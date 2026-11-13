@@ -19,6 +19,7 @@
     "voices/alexandre-comfort-f71162ed-v1/profile.json",
     "voices/alexandre-comfort-f71162ed-v2/profile.json",
     "voices/alexandre-v1/profile.json",
+    "voices/altair-v1/profile.json",
     "voices/alvite-v1/profile.json",
     "voices/andre-v1/profile.json",
     "voices/ester-v1/profile.json",
@@ -155,7 +156,10 @@
     "sources/56a35fab64f9f9dcc545e436117db58ae99011f6320c471db60a3e197813d585.wav": "56a35fab64f9f9dcc545e436117db58ae99011f6320c471db60a3e197813d585",
     "references/e1c3ba72856ae95a61b02e43f02c6a7768cac5d4685aa440ef914ac86cca4ee4.wav": "e1c3ba72856ae95a61b02e43f02c6a7768cac5d4685aa440ef914ac86cca4ee4",
     "voices/tony-stark-v1/profile.json": "6a08988cae06c604acc4616063e33a22d9c95ca50d7497f125d72cfa516460b2",
-    "sources/689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34.wav": "689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34"
+    "sources/689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34.wav": "689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34",
+    "references/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786",
+    "voices/altair-v1/profile.json": "a50a34e169d6a27752a3e53a3aa02facc4d09efa4b243cf487d404b17eacafeb",
+    "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786"
   },
   "sources": {
     "manu-v1": {
@@ -308,6 +312,10 @@
     },
     "tony-stark-v1": {
       "file": "sources/689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34.wav",
+      "original_filename": "original.wav"
+    },
+    "altair-v1": {
+      "file": "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav",
       "original_filename": "original.wav"
     }
   },
