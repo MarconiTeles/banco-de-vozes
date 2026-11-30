@@ -34,6 +34,7 @@
     "voices/manu-indignada-v2/profile.json",
     "voices/manu-v1/profile.json",
     "voices/marconi-v1/profile.json",
+    "voices/narrador-ia-ref-esteroides-v1/profile.json",
     "voices/narrador-ia-segmind-v1/profile.json",
     "voices/polo-b2-pov01-15003d23-v1/profile.json",
     "voices/polo-b2-pov01-15003d23-v2/profile.json",
@@ -171,7 +172,10 @@
     "sources/ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e.wav": "ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e",
     "references/d431467100ecb3aadf953cb9da2c28b3b7e1695ccb37d3c2161b7ac4361780cd.wav": "d431467100ecb3aadf953cb9da2c28b3b7e1695ccb37d3c2161b7ac4361780cd",
     "voices/narrador-ia-segmind-v1/profile.json": "f30e9a077a853db100f843bbd7a519cc45e825bbec7f536bb5135c649ffdaacd",
-    "sources/18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee.wav": "18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee"
+    "sources/18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee.wav": "18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee",
+    "references/0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735.wav": "0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735",
+    "voices/narrador-ia-ref-esteroides-v1/profile.json": "5dc8473d2348ea80abeb032ce61a545d981857ac1ae8e19de2d092b82b29b003",
+    "sources/0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735.wav": "0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735"
   },
   "sources": {
     "manu-v1": {
@@ -340,6 +344,10 @@
     },
     "narrador-ia-segmind-v1": {
       "file": "sources/18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-ia-ref-esteroides-v1": {
+      "file": "sources/0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735.wav",
       "original_filename": "original.wav"
     }
   },
