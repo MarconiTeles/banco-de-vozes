@@ -35,6 +35,7 @@
     "voices/manu-v1/profile.json",
     "voices/marconi-v1/profile.json",
     "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json",
+    "voices/narrador-cgxz-omni-v2/profile.json",
     "voices/narrador-ia-ref-esteroides-v1/profile.json",
     "voices/narrador-ia-ref-esteroides-v2/profile.json",
     "voices/narrador-ia-ref-esteroides-v3/profile.json",
@@ -187,7 +188,10 @@
     "sources/e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f.wav": "e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f",
     "references/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav": "ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74",
     "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json": "6decb4c489909bdc868a58ec7e503626ef4a2ea0411cf6bee50044363490aaaa",
-    "sources/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav": "ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74"
+    "sources/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav": "ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74",
+    "references/63db5cb43bba1728ecaa79c01f6df5c83a2f11c4ce5a05b2c5acb04986f30f5c.wav": "63db5cb43bba1728ecaa79c01f6df5c83a2f11c4ce5a05b2c5acb04986f30f5c",
+    "voices/narrador-cgxz-omni-v2/profile.json": "326a9ead6fe0bfd77f92802f39bf6985ce29f3abe8f0bb17a051cdca37dae959",
+    "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav": "3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa"
   },
   "sources": {
     "manu-v1": {
@@ -372,6 +376,10 @@
     },
     "narrador-camiseta-cu17tr6jhdb4r-v1": {
       "file": "sources/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-cgxz-omni-v2": {
+      "file": "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav",
       "original_filename": "original.wav"
     }
   },
