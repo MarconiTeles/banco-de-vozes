@@ -29,6 +29,7 @@
     "voices/cowboy-calcajeans-1126-223-v1/profile.json",
     "voices/cowboy-rodeio-calcajeans-v1/profile.json",
     "voices/cujbd-pai-v1/profile.json",
+    "voices/dr-elias-comfort-v1/profile.json",
     "voices/ester-v1/profile.json",
     "voices/fernando-v1/profile.json",
     "voices/fernando-vo-empolgado-v1/profile.json",
@@ -227,7 +228,10 @@
     "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav": "8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f",
     "references/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6",
     "voices/alfaiate-comfort-1126-29-v1/profile.json": "1ea1cf85a75f7f181f46c73541459efd1a4cb2f11610686c6cc79dd730545cfc",
-    "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6"
+    "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6",
+    "references/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
+    "voices/dr-elias-comfort-v1/profile.json": "3db1e791137b8adab7b972dee37ba76795930d085f780f382824be6e59d4d25d",
+    "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841"
   },
   "sources": {
     "manu-v1": {
@@ -452,6 +456,10 @@
     },
     "alfaiate-comfort-1126-29-v1": {
       "file": "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav",
+      "original_filename": "original.wav"
+    },
+    "dr-elias-comfort-v1": {
+      "file": "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav",
       "original_filename": "original.wav"
     }
   },
