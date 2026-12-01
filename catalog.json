@@ -45,6 +45,7 @@
     "voices/narrador-ia-ref-esteroides-v2/profile.json",
     "voices/narrador-ia-ref-esteroides-v3/profile.json",
     "voices/narrador-ia-segmind-v1/profile.json",
+    "voices/overshirt-airton-1126-1369-v1/profile.json",
     "voices/polo-b2-pov01-15003d23-v1/profile.json",
     "voices/polo-b2-pov01-15003d23-v2/profile.json",
     "voices/polo-b2-pov02-15003d23-v1/profile.json",
@@ -219,7 +220,10 @@
     "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
     "references/8a43f58bcc33324b398eb27d78659519d18de75ad51c68e8535ce6b6206deb23.wav": "8a43f58bcc33324b398eb27d78659519d18de75ad51c68e8535ce6b6206deb23",
     "voices/cowboy-calcajeans-1126-223-v1/profile.json": "4bf8742d454670bd9561e8955a48cb315999828288a940ab910c0b2860d93e3a",
-    "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav": "3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70"
+    "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav": "3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70",
+    "references/a38d3e134c6b50c8b55eedc3041c03895dc909e0b032d3d62a698119a1b36181.wav": "a38d3e134c6b50c8b55eedc3041c03895dc909e0b032d3d62a698119a1b36181",
+    "voices/overshirt-airton-1126-1369-v1/profile.json": "3bd2fa0ec2d2766540f2d81f3a9eb6dc25b51503511143daf940ccfdb9bd6404",
+    "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav": "8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f"
   },
   "sources": {
     "manu-v1": {
@@ -436,6 +440,10 @@
     },
     "cowboy-calcajeans-1126-223-v1": {
       "file": "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav",
+      "original_filename": "original.wav"
+    },
+    "overshirt-airton-1126-1369-v1": {
+      "file": "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav",
       "original_filename": "original.wav"
     }
   },
