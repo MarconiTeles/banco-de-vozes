@@ -50,6 +50,7 @@
     "voices/polo-b2-pov04-15003d23-v2/profile.json",
     "voices/polo-b2-pov05-15003d23-v1/profile.json",
     "voices/polo-b2-pov05-15003d23-v2/profile.json",
+    "voices/senhor-comfort-var8-v1/profile.json",
     "voices/tio-phill-v1/profile.json",
     "voices/tony-garrido-v1-restaurada/profile.json",
     "voices/tony-garrido-v1/profile.json",
@@ -191,7 +192,10 @@
     "sources/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav": "ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74",
     "references/63db5cb43bba1728ecaa79c01f6df5c83a2f11c4ce5a05b2c5acb04986f30f5c.wav": "63db5cb43bba1728ecaa79c01f6df5c83a2f11c4ce5a05b2c5acb04986f30f5c",
     "voices/narrador-cgxz-omni-v2/profile.json": "326a9ead6fe0bfd77f92802f39bf6985ce29f3abe8f0bb17a051cdca37dae959",
-    "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav": "3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa"
+    "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav": "3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa",
+    "references/dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912.wav": "dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912",
+    "voices/senhor-comfort-var8-v1/profile.json": "e69c333fedf552e80ba8cc2da309ef1fae5b8c79c89c8d68907d25d9a8517346",
+    "sources/dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912.wav": "dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912"
   },
   "sources": {
     "manu-v1": {
@@ -380,6 +384,10 @@
     },
     "narrador-cgxz-omni-v2": {
       "file": "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav",
+      "original_filename": "original.wav"
+    },
+    "senhor-comfort-var8-v1": {
+      "file": "sources/dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912.wav",
       "original_filename": "original.wav"
     }
   },
