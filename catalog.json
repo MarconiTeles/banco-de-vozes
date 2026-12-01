@@ -21,6 +21,7 @@
     "voices/alexandre-comfort-f71162ed-v1/profile.json",
     "voices/alexandre-comfort-f71162ed-v2/profile.json",
     "voices/alexandre-v1/profile.json",
+    "voices/alfaiate-comfort-1126-29-v1/profile.json",
     "voices/alvite-v1/profile.json",
     "voices/andre-v1/profile.json",
     "voices/cowboy-calcajeans-1096-v1/profile.json",
@@ -223,7 +224,10 @@
     "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav": "3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70",
     "references/a38d3e134c6b50c8b55eedc3041c03895dc909e0b032d3d62a698119a1b36181.wav": "a38d3e134c6b50c8b55eedc3041c03895dc909e0b032d3d62a698119a1b36181",
     "voices/overshirt-airton-1126-1369-v1/profile.json": "3bd2fa0ec2d2766540f2d81f3a9eb6dc25b51503511143daf940ccfdb9bd6404",
-    "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav": "8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f"
+    "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav": "8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f",
+    "references/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6",
+    "voices/alfaiate-comfort-1126-29-v1/profile.json": "1ea1cf85a75f7f181f46c73541459efd1a4cb2f11610686c6cc79dd730545cfc",
+    "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6"
   },
   "sources": {
     "manu-v1": {
@@ -444,6 +448,10 @@
     },
     "overshirt-airton-1126-1369-v1": {
       "file": "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav",
+      "original_filename": "original.wav"
+    },
+    "alfaiate-comfort-1126-29-v1": {
+      "file": "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav",
       "original_filename": "original.wav"
     }
   },
