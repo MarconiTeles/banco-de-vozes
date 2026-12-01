@@ -22,6 +22,7 @@
     "voices/altair-v1/profile.json",
     "voices/alvite-v1/profile.json",
     "voices/andre-v1/profile.json",
+    "voices/dr-elias-comfort-v1/profile.json",
     "voices/ester-v1/profile.json",
     "voices/fernando-v1/profile.json",
     "voices/fernando-vo-empolgado-v1/profile.json",
@@ -159,7 +160,10 @@
     "sources/689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34.wav": "689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34",
     "references/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786",
     "voices/altair-v1/profile.json": "a50a34e169d6a27752a3e53a3aa02facc4d09efa4b243cf487d404b17eacafeb",
-    "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786"
+    "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786",
+    "references/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
+    "voices/dr-elias-comfort-v1/profile.json": "20b450a0a814590860639cf4306ef33352ad23c068414f4980aa5ffcfd6ead3b",
+    "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841"
   },
   "sources": {
     "manu-v1": {
@@ -316,6 +320,10 @@
     },
     "altair-v1": {
       "file": "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav",
+      "original_filename": "original.wav"
+    },
+    "dr-elias-comfort-v1": {
+      "file": "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav",
       "original_filename": "original.wav"
     }
   },
