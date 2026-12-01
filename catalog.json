@@ -25,6 +25,7 @@
     "voices/andre-v1/profile.json",
     "voices/cowboy-calcajeans-1096-v1/profile.json",
     "voices/cowboy-calcajeans-1096-v2/profile.json",
+    "voices/cowboy-calcajeans-1126-223-v1/profile.json",
     "voices/cowboy-rodeio-calcajeans-v1/profile.json",
     "voices/cujbd-pai-v1/profile.json",
     "voices/ester-v1/profile.json",
@@ -215,7 +216,10 @@
     "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f",
     "references/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
     "voices/senhor-gola-alta-amalfi-v1/profile.json": "b6670acc6ad27d13fa30f31a6f8dbd67027f420720900c54fcdfb856cabc3b6e",
-    "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e"
+    "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
+    "references/8a43f58bcc33324b398eb27d78659519d18de75ad51c68e8535ce6b6206deb23.wav": "8a43f58bcc33324b398eb27d78659519d18de75ad51c68e8535ce6b6206deb23",
+    "voices/cowboy-calcajeans-1126-223-v1/profile.json": "4bf8742d454670bd9561e8955a48cb315999828288a940ab910c0b2860d93e3a",
+    "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav": "3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70"
   },
   "sources": {
     "manu-v1": {
@@ -428,6 +432,10 @@
     },
     "senhor-gola-alta-amalfi-v1": {
       "file": "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-calcajeans-1126-223-v1": {
+      "file": "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav",
       "original_filename": "original.wav"
     }
   },
