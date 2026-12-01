@@ -42,6 +42,7 @@
     "voices/manu-indignada-v1/profile.json",
     "voices/manu-indignada-v2/profile.json",
     "voices/manu-v1/profile.json",
+    "voices/marcio-calca-comfort-1026-2201-v1/profile.json",
     "voices/marconi-v1/profile.json",
     "voices/narrador-camiseta-1126-1002-v1/profile.json",
     "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json",
@@ -251,7 +252,10 @@
     "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
     "references/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138",
     "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json": "4f3376109c8f8e41e53d11e9409231cc80a6fee50a50a6edbfc04a1d7c6612d6",
-    "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138"
+    "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138",
+    "references/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav": "be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f",
+    "voices/marcio-calca-comfort-1026-2201-v1/profile.json": "debb0793f99765023a80b2e8c28baa5e4493991a12c950ed96d3afd3042c6207",
+    "sources/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav": "be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f"
   },
   "sources": {
     "manu-v1": {
@@ -500,6 +504,10 @@
     },
     "cowboy-curral-calcajeans-1126-1096-v1": {
       "file": "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav",
+      "original_filename": "original.wav"
+    },
+    "marcio-calca-comfort-1026-2201-v1": {
+      "file": "sources/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav",
       "original_filename": "original.wav"
     }
   },
