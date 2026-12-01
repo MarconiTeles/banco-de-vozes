@@ -55,6 +55,7 @@
     "voices/polo-b2-pov05-15003d23-v1/profile.json",
     "voices/polo-b2-pov05-15003d23-v2/profile.json",
     "voices/senhor-comfort-var8-v1/profile.json",
+    "voices/senhor-gola-alta-amalfi-v1/profile.json",
     "voices/tio-phill-v1/profile.json",
     "voices/tony-garrido-v1-restaurada/profile.json",
     "voices/tony-garrido-v1/profile.json",
@@ -211,7 +212,10 @@
     "sources/3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862.wav": "3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862",
     "references/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f",
     "voices/airton-calcajeans-1126-973-v1/profile.json": "aecd2af6dc10cc0e9fa8fab10cb206a4ddd0758943273dee0dce479c05868840",
-    "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f"
+    "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f",
+    "references/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
+    "voices/senhor-gola-alta-amalfi-v1/profile.json": "b6670acc6ad27d13fa30f31a6f8dbd67027f420720900c54fcdfb856cabc3b6e",
+    "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e"
   },
   "sources": {
     "manu-v1": {
@@ -420,6 +424,10 @@
     },
     "airton-calcajeans-1126-973-v1": {
       "file": "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav",
+      "original_filename": "original.wav"
+    },
+    "senhor-gola-alta-amalfi-v1": {
+      "file": "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav",
       "original_filename": "original.wav"
     }
   },
