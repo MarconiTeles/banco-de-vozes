@@ -1,0 +1,13 @@
+{
+  "id": "iago-segmind-cu17tr6jhdcjc-v1",
+  "transcript": "Olha, ou a camiseta é apertada demais e marca a barriga, ou é tão larga que some com o seu braço e com o seu ombro.",
+  "direction": "Iago (personagem canônico da Minimal) no estúdio cinza da produção CU-17tr6jhdcjc: voz masculina adulta grave e encorpada, do peito, sotaque carioca, conversa animada e próxima com a câmera. Voz sintética gerada pelo Omni 1.2 Flash na Segmind (não é clone de pessoa real). Referência = take B03 desta produção. Uso: unificar a voz de todos os takes falados do Iago nesta produção (Seed-VC).",
+  "authorized_by": "Voz sintética do Omni 1.2 Flash (Segmind) gerada na produção CU-17tr6jhdcjc; voz Drama pedida na ordem autorizada por Marconi (orq, 01/12/2026)",
+  "reference_sha256": "261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132",
+  "created_at": "2026-12-01T23:23:50.820906+00:00",
+  "name": "iago-segmind-cu17tr6jhdcjc-v1",
+  "reference": "references/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav",
+  "language": "pt-BR",
+  "listening_verified": false,
+  "authorization_scope": "Conforme autorização de origem."
+}

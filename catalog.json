@@ -42,6 +42,7 @@
     "voices/genio-jumanji-v1/profile.json",
     "voices/house-v1-restaurada/profile.json",
     "voices/house-v1/profile.json",
+    "voices/iago-segmind-cu17tr6jhdcjc-v1/profile.json",
     "voices/manu-indignada-v1/profile.json",
     "voices/manu-indignada-v2/profile.json",
     "voices/manu-v1/profile.json",
@@ -271,7 +272,10 @@
     "sources/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav": "09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c",
     "references/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75",
     "voices/narrador-desenho-1126-887-v1/profile.json": "ab65dc2bd34e45b5252bded60d55be7af2e823aa52b11b9a3d1856b7548c4485",
-    "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75"
+    "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75",
+    "references/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav": "261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132",
+    "voices/iago-segmind-cu17tr6jhdcjc-v1/profile.json": "c5d87f5c56da9575b8a3156184ec762e5b6b000ed05c680e973b089dd9c83954",
+    "sources/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav": "261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132"
   },
   "sources": {
     "manu-v1": {
@@ -540,6 +544,10 @@
     },
     "narrador-desenho-1126-887-v1": {
       "file": "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav",
+      "original_filename": "original.wav"
+    },
+    "iago-segmind-cu17tr6jhdcjc-v1": {
+      "file": "sources/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav",
       "original_filename": "original.wav"
     }
   },
