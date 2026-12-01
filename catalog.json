@@ -31,6 +31,7 @@
     "voices/cujbd-pai-v1/profile.json",
     "voices/dr-elias-comfort-v1/profile.json",
     "voices/ester-v1/profile.json",
+    "voices/felipe-ladeira-overshirt-1026-2692-v1/profile.json",
     "voices/fernando-v1/profile.json",
     "voices/fernando-vo-empolgado-v1/profile.json",
     "voices/fernando-vo-empolgado-v2/profile.json",
@@ -239,7 +240,10 @@
     "sources/2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c.wav": "2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c",
     "references/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav": "90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f",
     "voices/overshirt-1126-969-v1/profile.json": "4d2b1d8eb33d79c08ac741fa59b60ecb2eb6bf36ce27bf89b4608791254f6331",
-    "sources/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav": "90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f"
+    "sources/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav": "90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f",
+    "references/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84",
+    "voices/felipe-ladeira-overshirt-1026-2692-v1/profile.json": "c7ce061f568019a3c9bf72a7aa31a43e387ef8e5e050a1d151222ab7b00e3197",
+    "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84"
   },
   "sources": {
     "manu-v1": {
@@ -476,6 +480,10 @@
     },
     "overshirt-1126-969-v1": {
       "file": "sources/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav",
+      "original_filename": "original.wav"
+    },
+    "felipe-ladeira-overshirt-1026-2692-v1": {
+      "file": "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav",
       "original_filename": "original.wav"
     }
   },
