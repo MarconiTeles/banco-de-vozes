@@ -50,6 +50,7 @@
     "voices/narrador-camiseta-1126-1002-v1/profile.json",
     "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json",
     "voices/narrador-cgxz-omni-v2/profile.json",
+    "voices/narrador-desenho-1126-887-v1/profile.json",
     "voices/narrador-ia-ref-esteroides-v1/profile.json",
     "voices/narrador-ia-ref-esteroides-v2/profile.json",
     "voices/narrador-ia-ref-esteroides-v3/profile.json",
@@ -267,7 +268,10 @@
     "sources/109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f.wav": "109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f",
     "references/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav": "09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c",
     "voices/calcacomfort-escritorio-1126-580-v1/profile.json": "24637dfb4f4d92793024ff5d2f7508288dc8df5dccee85b3f5b9fa833c8c2c85",
-    "sources/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav": "09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c"
+    "sources/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav": "09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c",
+    "references/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75",
+    "voices/narrador-desenho-1126-887-v1/profile.json": "ab65dc2bd34e45b5252bded60d55be7af2e823aa52b11b9a3d1856b7548c4485",
+    "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75"
   },
   "sources": {
     "manu-v1": {
@@ -532,6 +536,10 @@
     },
     "calcacomfort-escritorio-1126-580-v1": {
       "file": "sources/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-desenho-1126-887-v1": {
+      "file": "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav",
       "original_filename": "original.wav"
     }
   },
