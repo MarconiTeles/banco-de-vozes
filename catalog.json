@@ -63,6 +63,7 @@
     "voices/polo-b2-pov05-15003d23-v2/profile.json",
     "voices/senhor-comfort-var8-v1/profile.json",
     "voices/senhor-gola-alta-amalfi-v1/profile.json",
+    "voices/senhor-overshirt-1126-970-v1/profile.json",
     "voices/tio-phill-v1/profile.json",
     "voices/tony-garrido-v1-restaurada/profile.json",
     "voices/tony-garrido-v1/profile.json",
@@ -243,7 +244,10 @@
     "sources/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav": "90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f",
     "references/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84",
     "voices/felipe-ladeira-overshirt-1026-2692-v1/profile.json": "c7ce061f568019a3c9bf72a7aa31a43e387ef8e5e050a1d151222ab7b00e3197",
-    "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84"
+    "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84",
+    "references/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
+    "voices/senhor-overshirt-1126-970-v1/profile.json": "2bb1857fe2f4c9abf49fe2e95d9ccbd4ba5a621966ee3002c82d260a9123157d",
+    "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382"
   },
   "sources": {
     "manu-v1": {
@@ -484,6 +488,10 @@
     },
     "felipe-ladeira-overshirt-1026-2692-v1": {
       "file": "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav",
+      "original_filename": "original.wav"
+    },
+    "senhor-overshirt-1126-970-v1": {
+      "file": "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav",
       "original_filename": "original.wav"
     }
   },
