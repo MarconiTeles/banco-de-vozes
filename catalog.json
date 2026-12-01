@@ -27,6 +27,7 @@
     "voices/cowboy-calcajeans-1096-v1/profile.json",
     "voices/cowboy-calcajeans-1096-v2/profile.json",
     "voices/cowboy-calcajeans-1126-223-v1/profile.json",
+    "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json",
     "voices/cowboy-rodeio-calcajeans-v1/profile.json",
     "voices/cujbd-pai-v1/profile.json",
     "voices/dr-elias-comfort-v1/profile.json",
@@ -247,7 +248,10 @@
     "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84",
     "references/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
     "voices/senhor-overshirt-1126-970-v1/profile.json": "2bb1857fe2f4c9abf49fe2e95d9ccbd4ba5a621966ee3002c82d260a9123157d",
-    "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382"
+    "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
+    "references/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138",
+    "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json": "4f3376109c8f8e41e53d11e9409231cc80a6fee50a50a6edbfc04a1d7c6612d6",
+    "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138"
   },
   "sources": {
     "manu-v1": {
@@ -492,6 +496,10 @@
     },
     "senhor-overshirt-1126-970-v1": {
       "file": "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-curral-calcajeans-1126-1096-v1": {
+      "file": "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav",
       "original_filename": "original.wav"
     }
   },
