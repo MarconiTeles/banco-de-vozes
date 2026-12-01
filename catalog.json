@@ -16,6 +16,7 @@
     "voices/airton-1-carioca-ugc-v2/profile.json",
     "voices/airton-1-carioca-ugc-v3/profile.json",
     "voices/airton-1-v1/profile.json",
+    "voices/airton-calcajeans-1126-973-v1/profile.json",
     "voices/airton-flow-camiseta-urgencia-v1/profile.json",
     "voices/alexandre-comfort-f71162ed-v1/profile.json",
     "voices/alexandre-comfort-f71162ed-v2/profile.json",
@@ -207,7 +208,10 @@
     "sources/467c6ff2ce4830e4b0acdf076192042c863f606934d80ad68b553da8f6f14441.wav": "467c6ff2ce4830e4b0acdf076192042c863f606934d80ad68b553da8f6f14441",
     "references/c746c1d4fee06aeca02d91b3eff6d3a592f56d7d4e56397ccbeb38cc58a0444c.wav": "c746c1d4fee06aeca02d91b3eff6d3a592f56d7d4e56397ccbeb38cc58a0444c",
     "voices/cowboy-calcajeans-1096-v2/profile.json": "ba35ca5cc7bae41c776d54235aebd463e03c187b7aea4dbb67eb24dee480c677",
-    "sources/3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862.wav": "3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862"
+    "sources/3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862.wav": "3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862",
+    "references/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f",
+    "voices/airton-calcajeans-1126-973-v1/profile.json": "aecd2af6dc10cc0e9fa8fab10cb206a4ddd0758943273dee0dce479c05868840",
+    "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f"
   },
   "sources": {
     "manu-v1": {
@@ -412,6 +416,10 @@
     },
     "cowboy-calcajeans-1096-v2": {
       "file": "sources/3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862.wav",
+      "original_filename": "original.wav"
+    },
+    "airton-calcajeans-1126-973-v1": {
+      "file": "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav",
       "original_filename": "original.wav"
     }
   },
