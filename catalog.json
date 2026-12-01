@@ -41,6 +41,7 @@
     "voices/manu-indignada-v2/profile.json",
     "voices/manu-v1/profile.json",
     "voices/marconi-v1/profile.json",
+    "voices/narrador-camiseta-1126-1002-v1/profile.json",
     "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json",
     "voices/narrador-cgxz-omni-v2/profile.json",
     "voices/narrador-ia-ref-esteroides-v1/profile.json",
@@ -231,7 +232,10 @@
     "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6",
     "references/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
     "voices/dr-elias-comfort-v1/profile.json": "3db1e791137b8adab7b972dee37ba76795930d085f780f382824be6e59d4d25d",
-    "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841"
+    "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
+    "references/9eea113f8e69860b3c83a0a4bcf8a78cb4f7b8510b8d6cefd33420d96797d1fd.wav": "9eea113f8e69860b3c83a0a4bcf8a78cb4f7b8510b8d6cefd33420d96797d1fd",
+    "voices/narrador-camiseta-1126-1002-v1/profile.json": "7d2c2fbbf77fb16560e3ba99840694be6fe7ce9e78bc63faca33c9703cb2e4ca",
+    "sources/2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c.wav": "2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c"
   },
   "sources": {
     "manu-v1": {
@@ -460,6 +464,10 @@
     },
     "dr-elias-comfort-v1": {
       "file": "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-camiseta-1126-1002-v1": {
+      "file": "sources/2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c.wav",
       "original_filename": "original.wav"
     }
   },
