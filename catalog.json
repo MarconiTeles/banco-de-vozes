@@ -29,6 +29,7 @@
     "voices/cowboy-calcajeans-1126-223-v1/profile.json",
     "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json",
     "voices/cowboy-rodeio-calcajeans-v1/profile.json",
+    "voices/cowboy-varanda-calcajeans-1126-1309-v1/profile.json",
     "voices/cujbd-pai-v1/profile.json",
     "voices/dr-elias-comfort-v1/profile.json",
     "voices/ester-v1/profile.json",
@@ -259,7 +260,10 @@
     "sources/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav": "be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f",
     "references/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav": "a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875",
     "voices/fernando-augusto-calcacomfort-1026-2877-v1/profile.json": "6be549d485fc8531730d852fbee21d74cab6073addb1af7bbf5af9624a6eb225",
-    "sources/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav": "a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875"
+    "sources/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav": "a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875",
+    "references/91a93f2a37803a9214f51dd377ee191977898ba1d703aca63ae4ddb7a3500c08.wav": "91a93f2a37803a9214f51dd377ee191977898ba1d703aca63ae4ddb7a3500c08",
+    "voices/cowboy-varanda-calcajeans-1126-1309-v1/profile.json": "9ec91df0fe999e4fa8c6da3561777f9bf5c9ea61d4ac70cf165ddc40792e9dfa",
+    "sources/109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f.wav": "109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f"
   },
   "sources": {
     "manu-v1": {
@@ -516,6 +520,10 @@
     },
     "fernando-augusto-calcacomfort-1026-2877-v1": {
       "file": "sources/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-varanda-calcajeans-1126-1309-v1": {
+      "file": "sources/109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f.wav",
       "original_filename": "original.wav"
     }
   },
