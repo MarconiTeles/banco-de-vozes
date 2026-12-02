@@ -9,7 +9,8 @@
     "slug": "elevenlabs-v4-tts",
     "model_id": "eleven_v4",
     "language_code": "pt",
-    "preco": "USD 0.168748 por 1000 caracteres"
+    "preco": "USD 0.168748 por 1000 caracteres",
+    "output_format_recomendado": "wav_44100 (PCM 44,1 kHz; enum aceito: mp3_44100_128/192/96/64, mp3_22050_32, opus_48000_64/128/192, wav_16000/22050/24000/44100/48000)"
   },
   "clone": {
     "slug": "elevenlabs-voice-clone",
@@ -352,22 +353,21 @@
     {
       "voz": "tony-stark",
       "grupo": "famoso",
-      "remote_name": "minimal-tony-stark-teste-z",
-      "voice_id": "iKZ6mdaaFHk63TWyr4bo",
+      "remote_name": "minimal-teste-tony-v2crua",
+      "voice_id": "YnKqxOzjrVgDHWAdBmQb",
       "profile_ids": [
         "tony-stark-v1",
         "tony-stark-v2"
       ],
       "referencias_clonadas": [
         {
-          "perfil": "tony-stark-v1 tratada (passa-altas 70 Hz + afftdn + loudnorm)",
-          "sha256": "b05e0cca66806e9c5bcb5dfc3553561e109acf520c77953b72b3c5ca32f92a49",
-          "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/sts/ref-tony-v1-tratada.wav"
+          "perfil": "tony-stark-v2",
+          "sha256": "20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e"
         }
       ],
       "requires_verification": false,
       "clone_request_id": null,
-      "clonado_em": "2026-12-02T19:07",
+      "clonado_em": "2026-12-02T16:16:00",
       "amostra": {
         "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-stark-iKZ6.mp3",
         "sha256": "6783cd6cc760ac2e1d279836c6866c30a96619535abdbcd5cc84d48516d1fc44",
@@ -382,11 +382,9 @@
       "clone_remove_background_noise": true,
       "escolha": {
         "em": "2026-12-02",
-        "motivo": "Marconi 02/12: usar o clone vencedor da thread 614a338f (melhoria do STS). iKZ6mdaaFHk63TWyr4bo: STS 0,638 vs referência tony-stark-v2 contra 0,611 do clone anterior; na locução TTS mede 0,800 (v1) / 0,784 (v2) contra 0,837 / 0,831 do anterior.",
+        "motivo": "Marconi 02/12: qualidade TTS. Clone da ref tony-stark-v2 crua (sem tratamento, sem remove_background_noise) media 0,807 em 3 tomadas eleven_v4 wav_44100 vs 0,772 do iKZ6 (ref v1 tratada) e 0,784 da ref longa de 84 s; melhor tomada 0,857 (WeSpeaker ResNet34 vs ref v2). Detalhes em C:/ULTRON/preparacao/segmind-vozes-20261202/qualidade/RESULTADO-QUALIDADE.md",
         "descartado": {
-          "voice_id": "T7Gd2EahJfBYSldcFzA6",
-          "remote_name": "minimal-tony-stark",
-          "amostra_identidade": 0.831
+          "voice_id": "iKZ6mdaaFHk63TWyr4bo"
         }
       }
     },
@@ -461,6 +459,12 @@
       "voice_id": "T7Gd2EahJfBYSldcFzA6",
       "remote_name": "minimal-tony-stark",
       "motivo": "variação descartada: Marconi 02/12: usar o clone vencedor da thread 614a338f (melhoria do STS). iKZ6mdaaFHk63TWyr4bo: STS 0,638 vs referência tony-stark-v2 contra 0,611 do clone anterior; na locução TTS mede 0,800 (v1) / 0,784 (v2) contra 0,837 / 0,831 do anterior.",
+      "em": "2026-12-02"
+    },
+    {
+      "voz": "tony-stark",
+      "voice_id": "iKZ6mdaaFHk63TWyr4bo",
+      "motivo": "substituido por YnKqxOzjrVgDHWAdBmQb (clone da ref v2 crua), melhor no TTS",
       "em": "2026-12-02"
     }
   ],
