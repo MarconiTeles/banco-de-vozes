@@ -25,6 +25,7 @@
     "voices/alvite-v1/profile.json",
     "voices/andre-v1/profile.json",
     "voices/calcacomfort-escritorio-1126-580-v1/profile.json",
+    "voices/camiseta-apartamento-1026-2720-v1/profile.json",
     "voices/cowboy-calcajeans-1096-v1/profile.json",
     "voices/cowboy-calcajeans-1096-v2/profile.json",
     "voices/cowboy-calcajeans-1126-223-v1/profile.json",
@@ -279,7 +280,10 @@
     "sources/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav": "261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132",
     "references/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav": "78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db",
     "voices/felipe-ladeira-camiseta-1026-2273-v1/profile.json": "12209c22e73d2a40b554881af2299cce988ddce8892498b5c0c16d5ade6249a5",
-    "sources/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav": "78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db"
+    "sources/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav": "78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db",
+    "references/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav": "792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81",
+    "voices/camiseta-apartamento-1026-2720-v1/profile.json": "01183cc9b74354545167323aa908187d903ffb67defc19cae3720ce280bafaa1",
+    "sources/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav": "792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81"
   },
   "sources": {
     "manu-v1": {
@@ -556,6 +560,10 @@
     },
     "felipe-ladeira-camiseta-1026-2273-v1": {
       "file": "sources/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav",
+      "original_filename": "original.wav"
+    },
+    "camiseta-apartamento-1026-2720-v1": {
+      "file": "sources/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav",
       "original_filename": "original.wav"
     }
   },
