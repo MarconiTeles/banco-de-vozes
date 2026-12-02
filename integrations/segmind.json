@@ -352,32 +352,43 @@
     {
       "voz": "tony-stark",
       "grupo": "famoso",
-      "remote_name": "minimal-tony-stark",
-      "voice_id": "T7Gd2EahJfBYSldcFzA6",
+      "remote_name": "minimal-tony-stark-teste-z",
+      "voice_id": "iKZ6mdaaFHk63TWyr4bo",
       "profile_ids": [
         "tony-stark-v1",
         "tony-stark-v2"
       ],
       "referencias_clonadas": [
         {
-          "perfil": "tony-stark-v2",
-          "sha256": "20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e"
+          "perfil": "tony-stark-v1 tratada (passa-altas 70 Hz + afftdn + loudnorm)",
+          "sha256": "b05e0cca66806e9c5bcb5dfc3553561e109acf520c77953b72b3c5ca32f92a49",
+          "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/sts/ref-tony-v1-tratada.wav"
         }
       ],
       "requires_verification": false,
-      "clone_request_id": "2d823e59326e6a75640fce3cfec57a12",
-      "clonado_em": "2026-12-02T14:35:53",
+      "clone_request_id": null,
+      "clonado_em": "2026-12-02T19:07",
       "amostra": {
-        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-stark.mp3",
-        "sha256": "c7d509fac0afa562f4a40e969bdfe3fd2686fc430e33afcb79ef0a6962ab8af4",
-        "request_id": "6b3293bbf4d9e79126a4866a7cce1b3f",
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-stark-iKZ6.mp3",
+        "sha256": "6783cd6cc760ac2e1d279836c6866c30a96619535abdbcd5cc84d48516d1fc44",
+        "request_id": "c248b43873ff2ff3756168adb1c6d563",
         "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
         "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
         "wer": 0.0,
-        "identidade_vs_referencia": 0.831
+        "identidade_vs_referencia": 0.8
       },
       "generation_tested": true,
-      "escuta": "não realizada"
+      "escuta": "não realizada",
+      "clone_remove_background_noise": true,
+      "escolha": {
+        "em": "2026-12-02",
+        "motivo": "Marconi 02/12: usar o clone vencedor da thread 614a338f (melhoria do STS). iKZ6mdaaFHk63TWyr4bo: STS 0,638 vs referência tony-stark-v2 contra 0,611 do clone anterior; na locução TTS mede 0,800 (v1) / 0,784 (v2) contra 0,837 / 0,831 do anterior.",
+        "descartado": {
+          "voice_id": "T7Gd2EahJfBYSldcFzA6",
+          "remote_name": "minimal-tony-stark",
+          "amostra_identidade": 0.831
+        }
+      }
     },
     {
       "voz": "voldemort",
@@ -443,6 +454,13 @@
       "voice_id": "kqPDJpeJ4SiLRsWgtikC",
       "remote_name": "minimal-tony-garrido-lenta",
       "motivo": "variação descartada: Marconi 02/12: só a melhor versão. tony-garrido (NiigyevtN4QTa6PhJNHK, clone da v3-limpa) média 0,597 vs as 5 referências contra 0,447 da lenta; a lenta (v4, desacelerada 15% com tom) fica 0,30–0,39 contra as outras 4 referências do Garrido.",
+      "em": "2026-12-02"
+    },
+    {
+      "voz": "tony-stark (clone anterior)",
+      "voice_id": "T7Gd2EahJfBYSldcFzA6",
+      "remote_name": "minimal-tony-stark",
+      "motivo": "variação descartada: Marconi 02/12: usar o clone vencedor da thread 614a338f (melhoria do STS). iKZ6mdaaFHk63TWyr4bo: STS 0,638 vs referência tony-stark-v2 contra 0,611 do clone anterior; na locução TTS mede 0,800 (v1) / 0,784 (v2) contra 0,837 / 0,831 do anterior.",
       "em": "2026-12-02"
     }
   ],
