@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "service": "Segmind (ElevenLabs operado pela Segmind)",
+  "conta": "minimal.marketing.ia (chave do segmind-kit)",
+  "updated_on": "2026-12-02",
+  "ordem": "Marconi 02/12/2026 14:20 (\"quero todas as nossas vozes prontas pra usar no segmind. sera o novo padrao de locucao\") e 14:26 (lista fechada: reais e famosos; narradores, canônicos, IA, marconi, alvite, andre e genio-jumanji ficam no Drama)",
+  "regra_provedor": "Perfil listado em profile_ids abaixo: locução padrão pela Segmind (elevenlabs-v4-tts, model_id eleven_v4, language_code pt, voice_id desta tabela), com Drama 3 como reserva automática em falha. Perfil ausente desta tabela: Drama 3, como antes.",
+  "tts": {
+    "slug": "elevenlabs-v4-tts",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "preco": "USD 0.168748 por 1000 caracteres"
+  },
+  "clone": {
+    "slug": "elevenlabs-voice-clone",
+    "preco": "USD 0.01 por clone",
+    "remove_background_noise": false
+  },
+  "speech_to_speech": {
+    "slug": "sts-eleven-labs",
+    "model_id": "eleven_multilingual_sts_v2",
+    "entrada": "input_audio (URL de MP3)",
+    "preco": "USD 0.00375 por segundo",
+    "teste": "C:/ULTRON/preparacao/segmind-vozes-20261202/sts"
+  },
+  "gestao": {
+    "listar": "GET https://api.segmind.com/v1/voices",
+    "apagar": "DELETE https://api.segmind.com/v1/voices/{voice_id}"
+  },
+  "persistencia": "O clone fica na conta ElevenLabs operada pela Segmind, não numa conta nossa; sem garantia documentada de persistência. Se um voice_id deixar de existir, reclonar da mesma referência (sha256 acima) e atualizar esta tabela.",
+  "voices": [
+    {
+      "voz": "alexandre",
+      "grupo": "real",
+      "remote_name": "minimal-alexandre",
+      "voice_id": "RUEjoo7XgYQdkgIwmvHj",
+      "profile_ids": [
+        "alexandre-v1"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "alexandre-v1",
+          "sha256": "ba2bd8face3017a11d4327cc2cf14ddcf4b0dded4763be3e4a090b7e9920e9f3"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "9231b82faddc38562283b87c1a57e4f4",
+      "clonado_em": "2026-12-02T14:28:31",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/alexandre.mp3",
+        "sha256": "0984d0409ca7fdcb996f920f615196d31baf182393babb919a366070d253082c",
+        "request_id": "965e830e9d14c2fd1eb1d5c5e06e3ff5",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.742
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "alexandre-comfort",
+      "grupo": "real",
+      "remote_name": "minimal-alexandre-comfort",
+      "voice_id": "PBtOmsD6jMq7Ktu0Zvcq",
+      "profile_ids": [
+        "alexandre-comfort-f71162ed-v1",
+        "alexandre-comfort-f71162ed-v2"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "alexandre-comfort-f71162ed-v1",
+          "sha256": "c8c2e2620f9342681962e7873363c598ad970637aabc6610f4d65d4dc98bdd4b"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "1cc9e7378cebbc1ae4fd6cb471eac954",
+      "clonado_em": "2026-12-02T14:28:56",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/alexandre-comfort.mp3",
+        "sha256": "79c3cf8012e2cb0eea46bad59790485ef28717f4957314c515beec76f05d9113",
+        "request_id": "c53eb98ce64afe38ad801dba87110e55",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da minimal, essa é uma amostra rápida da minha voz, falando corrido em português do Brasil",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.735
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "ester",
+      "grupo": "famoso",
+      "remote_name": "minimal-ester",
+      "voice_id": "Aatdrbck1289PE8sWglO",
+      "profile_ids": [
+        "ester-v1"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "ester-v1",
+          "sha256": "14c01572ee506c5a59daf39fe5d7b099291c385297d75e449bcd342f39f55942"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "223a884d91d55eed32684d1d8c353f25",
+      "clonado_em": "2026-12-02T14:29:45",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/ester.mp3",
+        "sha256": "ae43a2d97f0d0a4d7080fcffab8eb6564fadf6763d7e88ed61243e2bc3a36f89",
+        "request_id": "263ae4644f31276c1bbaa5d0de033c92",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.776
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "felipe-ladeira",
+      "grupo": "real",
+      "remote_name": "minimal-felipe-ladeira",
+      "voice_id": "2RAIXfZAfepRwrzdxqMY",
+      "profile_ids": [
+        "felipe-ladeira-overshirt-1026-2692-v1",
+        "felipe-ladeira-camiseta-1026-2273-v1"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "felipe-ladeira-overshirt-1026-2692-v1",
+          "sha256": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "64cde3e6ca8a63f2274e13fae4d1bf75",
+      "clonado_em": "2026-12-02T14:30:27",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/felipe-ladeira.mp3",
+        "sha256": "97c1750be2c7b5c0e0899954abb7e3210c9d91fb3a1b2c14a2708cd113d9475a",
+        "request_id": "c04f0b02465cefe69d04b6350b14149e",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.795
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "fernando",
+      "grupo": "real",
+      "remote_name": "minimal-fernando",
+      "voice_id": "OLHizCBiLpGPM2TlnN69",
+      "profile_ids": [
+        "fernando-v1",
+        "fernando-vo-empolgado-v1",
+        "fernando-vo-empolgado-v2"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "fernando-v1",
+          "sha256": "776eb340cd8e4f91adfc1e1013cd0d881f0df56fef6b5f68f564cf064cbbb4df"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "aab8b4befa000f18b16d1f8756d3e488",
+      "clonado_em": "2026-12-02T14:30:52",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/fernando.mp3",
+        "sha256": "84b0865754b1747667b37e12d0a4214c3c4017555aa7f1ec8144422ccd85dfe3",
+        "request_id": "54bb724174c02e9a0881fb2c14e18f7a",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.828
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "fernando-augusto",
+      "grupo": "real",
+      "remote_name": "minimal-fernando-augusto",
+      "voice_id": "Q4jbvougmuHatu0tBkkq",
+      "profile_ids": [
+        "fernando-augusto-calcacomfort-1026-2877-v1"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "fernando-augusto-calcacomfort-1026-2877-v1",
+          "sha256": "a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "a467b7298ffcf7955fc16c16fafbad6c",
+      "clonado_em": "2026-12-02T14:31:22",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/fernando-augusto.mp3",
+        "sha256": "54ab243994a6c26031bc34ecdd1643cbeaa17b48d42b93d2d27bbfe4a4b65899",
+        "request_id": "e3c1d29dd758cdbef8a2f5c5220589eb",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.79
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "house",
+      "grupo": "famoso",
+      "remote_name": "minimal-house",
+      "voice_id": "9Of3YR0wxrIAdlnokuGN",
+      "profile_ids": [
+        "house-v1",
+        "house-v1-restaurada"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "house-v1-restaurada",
+          "sha256": "005b95fe84c56e1eff66e0d3bb7761161436843bc45d4fa65bdb43df266c1014"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "af591b83eea601694b67c84414735972",
+      "clonado_em": "2026-12-02T14:32:12",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/house.mp3",
+        "sha256": "9f6affe049ea1971b53182132542b6845b0c5b32af313b23163f48e0450bf3d4",
+        "request_id": "b9b9fb619e474bddb2c5344c3f0caac4",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.741
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "manu",
+      "grupo": "real",
+      "remote_name": "minimal-manu",
+      "voice_id": "EJtD0znH70vpRiODaQYR",
+      "profile_ids": [
+        "manu-v1",
+        "manu-indignada-v1",
+        "manu-indignada-v2"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "manu-v1",
+          "sha256": "daf5927fa4a5ffb8d301e0f30d2a55e01e1adc2c67832912ff02d9eeef1e6ccf"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "d7b115486a2c5047287b78e74001ef76",
+      "clonado_em": "2026-12-02T14:32:43",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/manu.mp3",
+        "sha256": "9f1cd1493bad8cc434a83cae2d543a0e608cb28959e3a91e430770902246706c",
+        "request_id": "055f23d91bd8ad8bef1e9453064a6586",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.715
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "marcio",
+      "grupo": "real",
+      "remote_name": "minimal-marcio",
+      "voice_id": "pLjTqBhUtuW67eXx9Aps",
+      "profile_ids": [
+        "marcio-calca-comfort-1026-2201-v1"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "marcio-calca-comfort-1026-2201-v1",
+          "sha256": "be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "9da2de4944b27dc63d06f672134e6da8",
+      "clonado_em": "2026-12-02T14:33:14",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/marcio.mp3",
+        "sha256": "ebdf149ae19b1db20169b86b0d3a0fc05e89f7c6b485db4a3c60da50c01048d6",
+        "request_id": "ed6030193d00314ab1e3e111ad290807",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.833
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "tio-phill",
+      "grupo": "famoso",
+      "remote_name": "minimal-tio-phill",
+      "voice_id": "elEYaLLgpRsUmQ2Oprif",
+      "profile_ids": [
+        "tio-phill-v1"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "tio-phill-v1",
+          "sha256": "46ad28e674661417d1e838b3e97d4758c88b89b6b26dc8d8bd01cd0f8df16300"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "8b38a798628ee985a5b886b892bbd135",
+      "clonado_em": "2026-12-02T14:33:39",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tio-phill.mp3",
+        "sha256": "c3d6ccd48b990cb723efed4e4288a49ab26466bb26cc78bfdc5bb6f7c4e56eac",
+        "request_id": "fde7925310c81475c616787f3a7180d9",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.756
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "tony-garrido",
+      "grupo": "famoso",
+      "remote_name": "minimal-tony-garrido",
+      "voice_id": "NiigyevtN4QTa6PhJNHK",
+      "profile_ids": [
+        "tony-garrido-v1",
+        "tony-garrido-v1-restaurada",
+        "tony-garrido-v2",
+        "tony-garrido-v3-limpa"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "tony-garrido-v3-limpa",
+          "sha256": "96d7546bd5b1840ada3f7e99592b4f193de169502e9fe900ccfc0e9060203a4f"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "34066e8919c859af35177fef00ac7ffd",
+      "clonado_em": "2026-12-02T14:34:10",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-garrido.mp3",
+        "sha256": "d1870f060a6cf625e280753b766caa3028a781fe72af1710740caa52fe5902ab",
+        "request_id": "48fe405e9e956181803fbdc5f284b5c9",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.702
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "tony-garrido-lenta",
+      "grupo": "famoso",
+      "remote_name": "minimal-tony-garrido-lenta",
+      "voice_id": "kqPDJpeJ4SiLRsWgtikC",
+      "profile_ids": [
+        "tony-garrido-v4-limpa-lenta"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "tony-garrido-v4-limpa-lenta",
+          "sha256": "88cc6094c90ca803e563196a547aa2a1d46b142d0410b3aeb6d8344ad9c4dbdb"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "f3ab192242d2898fb1bf892647c08862",
+      "clonado_em": "2026-12-02T14:35:23",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-garrido-lenta.mp3",
+        "sha256": "e1641b00f19c02d0c0ed6d29cf7b7122b292aace829829d6698e0afbc05e0cbc",
+        "request_id": "723f140e5aa1a2f97aabc98ace75bfd4",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.757
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "tony-stark",
+      "grupo": "famoso",
+      "remote_name": "minimal-tony-stark",
+      "voice_id": "T7Gd2EahJfBYSldcFzA6",
+      "profile_ids": [
+        "tony-stark-v1",
+        "tony-stark-v2"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "tony-stark-v2",
+          "sha256": "20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "2d823e59326e6a75640fce3cfec57a12",
+      "clonado_em": "2026-12-02T14:35:53",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-stark.mp3",
+        "sha256": "c7d509fac0afa562f4a40e969bdfe3fd2686fc430e33afcb79ef0a6962ab8af4",
+        "request_id": "6b3293bbf4d9e79126a4866a7cce1b3f",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.831
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    },
+    {
+      "voz": "voldemort",
+      "grupo": "famoso",
+      "remote_name": "minimal-voldemort",
+      "voice_id": "yH3ns92JixyzP1PGmdIK",
+      "profile_ids": [
+        "voldemort-v1",
+        "voldemort-v2",
+        "voldemort-v2-restaurada"
+      ],
+      "referencias_clonadas": [
+        {
+          "perfil": "voldemort-v1",
+          "sha256": "87f72400bc120c78c11cd0f22cd90419915f77379fe56ba642264a0b607a5993"
+        },
+        {
+          "perfil": "voldemort-v2-restaurada",
+          "sha256": "8946198d032d88fcf7dbe89cb0bfbba3027aa2402428b15de791fbb09fba8e43"
+        }
+      ],
+      "requires_verification": false,
+      "clone_request_id": "fb9ed1a3166b7e29aa32029e870ef1c2",
+      "clonado_em": "2026-12-02T14:36:29",
+      "amostra": {
+        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/voldemort.mp3",
+        "sha256": "431c09487e81ae8da5013d2faad796a1b1681001bc86c889498936f3b5e58f11",
+        "request_id": "4fe00d895e89acbf1d0a58e8a1af4b02",
+        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
+        "wer": 0.0,
+        "identidade_vs_referencia": 0.808
+      },
+      "generation_tested": true,
+      "escuta": "não realizada"
+    }
+  ],
+  "apagadas": [
+    {
+      "voz": "marconi",
+      "voice_id": "uOCCcoj35sG6V0R4NQcq",
+      "motivo": "fora da lista da ordem de Marconi 02/12 14:26; DELETE /v1/voices HTTP 200 DELETED"
+    },
+    {
+      "voz": "narrador-ia-segmind",
+      "voice_id": "MNlabukb4s6hAFULTa58",
+      "motivo": "fora da lista da ordem de Marconi 02/12 14:26; DELETE /v1/voices HTTP 200 DELETED"
+    },
+    {
+      "voz": "airton-1",
+      "voice_id": "ZwQo1PwQUHvzevWT5HaX",
+      "motivo": "fora da lista da ordem de Marconi 02/12 14:26; DELETE /v1/voices HTTP 200 DELETED"
+    }
+  ]
+}

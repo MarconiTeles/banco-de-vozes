@@ -1,0 +1,13 @@
+{
+  "id": "senhor-gola-alta-amalfi-v1",
+  "transcript": "Ela é feita de algodão pima, uma das fibras mais macias do mundo. Encosta no pescoço e não pinica. E a gola é reforçada, com três centímetros de ribana firme. Eu puxo, solto e ela volta pro lugar. Não murcha, não faz onda e ela não dá bolinha, não perde a forma e a cor continua viva, mesmo se você lavar mais de cem vezes.",
+  "direction": "Senhor de 58 anos, personagem de IA do anúncio Minimal 1126-1090 (costa italiana). Voz masculina madura, animada, fala corrida de conversa.",
+  "authorized_by": "Marconi, 01/12/2026, ordem da tarefa CU-17tr6jhdp8p (Troca de Black para Perpetuo): gerar o trecho novo com a mesma voz do personagem de IA do video original 1126-1090; referencia = voz separada (BS-RoFormer) do proprio MP4 original, 5,30-22,45 s.",
+  "reference_sha256": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
+  "created_at": "2026-12-01T16:29:02.365986+00:00",
+  "name": "senhor-gola-alta-amalfi-v1",
+  "reference": "references/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav",
+  "language": "pt-BR",
+  "listening_verified": false,
+  "authorization_scope": "Conforme autorização de origem."
+}

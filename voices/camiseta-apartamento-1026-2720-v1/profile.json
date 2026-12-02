@@ -1,0 +1,13 @@
+{
+  "id": "camiseta-apartamento-1026-2720-v1",
+  "transcript": "Foi aí que eu vesti a camiseta Mínimal, que a revista Exame chamou de a camiseta perfeita. Ela é de algodão egípcio, que é bem mais macio, e foi feita pra ser mais justa no ombro, no peitoral e nos braços.",
+  "direction": "Homem de IA da Camiseta no apartamento com vista da cidade (criativo 1026-2720-BLACK26-CAMISETA-VID-FC-AIRTON), adulto, cabelo escuro e barba, voz masculina animada, fala corrida e viva, sotaque do proprio video. Referencia tirada do proprio video original (14,12-26,30 s), voz separada da trilha por BS-RoFormer, sem aceleracao nem alteracao de pitch. A marca Minimal se pronuncia MInimal.",
+  "authorized_by": "Marconi via orq, CU-17tr6jhdzaj, 01/12/2026 17h14 (voz do proprio video original 1026-2720 da Minimal, separada por BS-RoFormer; roteiro pede NOVA VOZ = mesma voz do personagem)",
+  "reference_sha256": "792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81",
+  "created_at": "2026-12-02T17:57:04.388733+00:00",
+  "name": "camiseta-apartamento-1026-2720-v1",
+  "reference": "references/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav",
+  "language": "pt-BR",
+  "listening_verified": false,
+  "authorization_scope": "Conforme autorização de origem."
+}

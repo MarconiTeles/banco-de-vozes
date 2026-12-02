@@ -1,0 +1,13 @@
+{
+  "id": "senhor-overshirt-1126-970-v1",
+  "transcript": "Essa aqui é a evolução do blazer. A Overshirt Minimal é feita com algodão premium. É leve, macia e não te prende em nada. Estico o braço até o volante, desço do carro e ela continua no lugar. Tem elasticidade, então não prende o braço e não perde a forma.",
+  "direction": "Senhor de cabelo branco e bigode, personagem IA do criativo 1126-970-BLACK26-OVERSHIRT (lago, conversível azul). Voz masculina madura, animada, ritmo de conversa. Referência tirada do próprio vídeo original (body 4,98-17,82 s), sem a trilha de Black (subtraída), sem aceleração nem alteração de pitch. A marca Minimal se pronuncia MÍnimal.",
+  "authorized_by": "Marconi, 01/12/2026, ordem da produção CU-17tr6jhdtgb (lote Troca de Black para Perpétuo): 'Geração Segmind Omni Flash 1080p, voz Drama'; roteiro: 'NOVA VOZ (mesma voz do personagem)'. Fonte: vídeo original 1126-970-BLACK26-OVERSHIRT-VID-FC-PERSONAGEMIA-META-H3.mp4 (sha256 f0b396e2dcfc9046543ee7edf5b048a6e715752a20954847a85550628e28999d), trecho 4,98-17,82 s.",
+  "reference_sha256": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
+  "created_at": "2026-12-01T21:11:08.878205+00:00",
+  "name": "senhor-overshirt-1126-970-v1",
+  "reference": "references/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav",
+  "language": "pt-BR",
+  "listening_verified": false,
+  "authorization_scope": "Conforme autorização de origem."
+}

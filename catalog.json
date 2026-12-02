@@ -16,25 +16,51 @@
     "voices/airton-1-carioca-ugc-v2/profile.json",
     "voices/airton-1-carioca-ugc-v3/profile.json",
     "voices/airton-1-v1/profile.json",
+    "voices/airton-calcajeans-1126-973-v1/profile.json",
+    "voices/airton-flow-camiseta-urgencia-v1/profile.json",
     "voices/alexandre-comfort-f71162ed-v1/profile.json",
     "voices/alexandre-comfort-f71162ed-v2/profile.json",
     "voices/alexandre-v1/profile.json",
+    "voices/alfaiate-comfort-1126-29-v1/profile.json",
     "voices/altair-v1/profile.json",
     "voices/alvite-v1/profile.json",
     "voices/andre-v1/profile.json",
+    "voices/calcacomfort-escritorio-1126-580-v1/profile.json",
+    "voices/camiseta-apartamento-1026-2720-v1/profile.json",
+    "voices/cowboy-calcajeans-1096-v1/profile.json",
+    "voices/cowboy-calcajeans-1096-v2/profile.json",
+    "voices/cowboy-calcajeans-1126-223-v1/profile.json",
     "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json",
+    "voices/cowboy-rodeio-calcajeans-v1/profile.json",
+    "voices/cowboy-varanda-calcajeans-1126-1309-v1/profile.json",
+    "voices/cujbd-pai-v1/profile.json",
     "voices/dr-elias-comfort-v1/profile.json",
     "voices/ester-v1/profile.json",
+    "voices/felipe-ladeira-camiseta-1026-2273-v1/profile.json",
+    "voices/felipe-ladeira-overshirt-1026-2692-v1/profile.json",
+    "voices/fernando-augusto-calcacomfort-1026-2877-v1/profile.json",
     "voices/fernando-v1/profile.json",
     "voices/fernando-vo-empolgado-v1/profile.json",
     "voices/fernando-vo-empolgado-v2/profile.json",
     "voices/genio-jumanji-v1/profile.json",
     "voices/house-v1-restaurada/profile.json",
     "voices/house-v1/profile.json",
+    "voices/iago-segmind-cu17tr6jhdcjc-v1/profile.json",
     "voices/manu-indignada-v1/profile.json",
     "voices/manu-indignada-v2/profile.json",
     "voices/manu-v1/profile.json",
+    "voices/marcio-calca-comfort-1026-2201-v1/profile.json",
     "voices/marconi-v1/profile.json",
+    "voices/narrador-camiseta-1126-1002-v1/profile.json",
+    "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json",
+    "voices/narrador-cgxz-omni-v2/profile.json",
+    "voices/narrador-desenho-1126-887-v1/profile.json",
+    "voices/narrador-ia-ref-esteroides-v1/profile.json",
+    "voices/narrador-ia-ref-esteroides-v2/profile.json",
+    "voices/narrador-ia-ref-esteroides-v3/profile.json",
+    "voices/narrador-ia-segmind-v1/profile.json",
+    "voices/overshirt-1126-969-v1/profile.json",
+    "voices/overshirt-airton-1126-1369-v1/profile.json",
     "voices/polo-b2-pov01-15003d23-v1/profile.json",
     "voices/polo-b2-pov01-15003d23-v2/profile.json",
     "voices/polo-b2-pov02-15003d23-v1/profile.json",
@@ -45,6 +71,9 @@
     "voices/polo-b2-pov04-15003d23-v2/profile.json",
     "voices/polo-b2-pov05-15003d23-v1/profile.json",
     "voices/polo-b2-pov05-15003d23-v2/profile.json",
+    "voices/senhor-comfort-var8-v1/profile.json",
+    "voices/senhor-gola-alta-amalfi-v1/profile.json",
+    "voices/senhor-overshirt-1126-970-v1/profile.json",
     "voices/tio-phill-v1/profile.json",
     "voices/tony-garrido-v1-restaurada/profile.json",
     "voices/tony-garrido-v1/profile.json",
@@ -52,6 +81,7 @@
     "voices/tony-garrido-v3-limpa/profile.json",
     "voices/tony-garrido-v4-limpa-lenta/profile.json",
     "voices/tony-stark-v1/profile.json",
+    "voices/tony-stark-v2/profile.json",
     "voices/voldemort-v1/profile.json",
     "voices/voldemort-v2-restaurada/profile.json",
     "voices/voldemort-v2/profile.json"
@@ -159,15 +189,105 @@
     "references/e1c3ba72856ae95a61b02e43f02c6a7768cac5d4685aa440ef914ac86cca4ee4.wav": "e1c3ba72856ae95a61b02e43f02c6a7768cac5d4685aa440ef914ac86cca4ee4",
     "voices/tony-stark-v1/profile.json": "6a08988cae06c604acc4616063e33a22d9c95ca50d7497f125d72cfa516460b2",
     "sources/689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34.wav": "689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34",
+    "references/7261173db3919ae435e0921050c3f986bf89a8ef785c307eab2b4dd58e6eb1e2.wav": "7261173db3919ae435e0921050c3f986bf89a8ef785c307eab2b4dd58e6eb1e2",
+    "voices/airton-flow-camiseta-urgencia-v1/profile.json": "7c545328ce60ab6573a695ea3f3dce004559c72dc371f8194486398e8fcc7321",
+    "sources/7261173db3919ae435e0921050c3f986bf89a8ef785c307eab2b4dd58e6eb1e2.wav": "7261173db3919ae435e0921050c3f986bf89a8ef785c307eab2b4dd58e6eb1e2",
+    "references/20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e.wav": "20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e",
+    "voices/tony-stark-v2/profile.json": "e55e667bad8fb714d0cbb8b0644e437e9385fe7c6bbf47ec63ce916fd0afd456",
+    "sources/20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e.wav": "20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e",
+    "references/ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e.wav": "ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e",
+    "voices/cujbd-pai-v1/profile.json": "3874f1c9f9221a8259cfc99213db89c0e333d0aafc039b0c379aeff72cecce41",
+    "sources/ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e.wav": "ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e",
+    "references/d431467100ecb3aadf953cb9da2c28b3b7e1695ccb37d3c2161b7ac4361780cd.wav": "d431467100ecb3aadf953cb9da2c28b3b7e1695ccb37d3c2161b7ac4361780cd",
+    "voices/narrador-ia-segmind-v1/profile.json": "f30e9a077a853db100f843bbd7a519cc45e825bbec7f536bb5135c649ffdaacd",
+    "sources/18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee.wav": "18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee",
+    "references/0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735.wav": "0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735",
+    "voices/narrador-ia-ref-esteroides-v1/profile.json": "5dc8473d2348ea80abeb032ce61a545d981857ac1ae8e19de2d092b82b29b003",
+    "sources/0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735.wav": "0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735",
+    "references/ff6d7e641f75e55421080cb48963927d6b6f808c0d16b7bd5d38c3da6c6ca871.wav": "ff6d7e641f75e55421080cb48963927d6b6f808c0d16b7bd5d38c3da6c6ca871",
+    "voices/narrador-ia-ref-esteroides-v2/profile.json": "fae1f708abf403257bfbfa4855bdd28549278915a6ed377a1b9b488efc6739b4",
+    "sources/ff6d7e641f75e55421080cb48963927d6b6f808c0d16b7bd5d38c3da6c6ca871.wav": "ff6d7e641f75e55421080cb48963927d6b6f808c0d16b7bd5d38c3da6c6ca871",
+    "references/e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f.wav": "e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f",
+    "voices/narrador-ia-ref-esteroides-v3/profile.json": "8cc5c12307383478cfffe3f78ec0ae103e1ac43bd3cf56af7e35e7a9f59fce7a",
+    "sources/e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f.wav": "e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f",
+    "references/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav": "ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74",
+    "voices/narrador-camiseta-cu17tr6jhdb4r-v1/profile.json": "6decb4c489909bdc868a58ec7e503626ef4a2ea0411cf6bee50044363490aaaa",
+    "sources/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav": "ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74",
+    "references/63db5cb43bba1728ecaa79c01f6df5c83a2f11c4ce5a05b2c5acb04986f30f5c.wav": "63db5cb43bba1728ecaa79c01f6df5c83a2f11c4ce5a05b2c5acb04986f30f5c",
+    "voices/narrador-cgxz-omni-v2/profile.json": "326a9ead6fe0bfd77f92802f39bf6985ce29f3abe8f0bb17a051cdca37dae959",
+    "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav": "3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa",
+    "references/dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912.wav": "dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912",
+    "voices/senhor-comfort-var8-v1/profile.json": "e69c333fedf552e80ba8cc2da309ef1fae5b8c79c89c8d68907d25d9a8517346",
+    "sources/dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912.wav": "dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912",
+    "references/04837f1435dd74bee1f821c17ec48a08e304a57e88d0a069fd5c0ee1522280a3.wav": "04837f1435dd74bee1f821c17ec48a08e304a57e88d0a069fd5c0ee1522280a3",
+    "voices/cowboy-rodeio-calcajeans-v1/profile.json": "4c7e28f3a9995c1963eb9907f2e79d07bd074fde2d3154a6ed109e81c2d95f53",
+    "sources/04837f1435dd74bee1f821c17ec48a08e304a57e88d0a069fd5c0ee1522280a3.wav": "04837f1435dd74bee1f821c17ec48a08e304a57e88d0a069fd5c0ee1522280a3",
+    "references/e07e31d10a753e6a66ef61d101b99e15b71503ab2e42ffdba94a22631fb9f857.wav": "e07e31d10a753e6a66ef61d101b99e15b71503ab2e42ffdba94a22631fb9f857",
+    "voices/cowboy-calcajeans-1096-v1/profile.json": "f6d9d23e550210a663efd0e8727311b636beecb180689842612d56dc888b571b",
+    "sources/467c6ff2ce4830e4b0acdf076192042c863f606934d80ad68b553da8f6f14441.wav": "467c6ff2ce4830e4b0acdf076192042c863f606934d80ad68b553da8f6f14441",
+    "references/c746c1d4fee06aeca02d91b3eff6d3a592f56d7d4e56397ccbeb38cc58a0444c.wav": "c746c1d4fee06aeca02d91b3eff6d3a592f56d7d4e56397ccbeb38cc58a0444c",
+    "voices/cowboy-calcajeans-1096-v2/profile.json": "ba35ca5cc7bae41c776d54235aebd463e03c187b7aea4dbb67eb24dee480c677",
+    "sources/3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862.wav": "3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862",
+    "references/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f",
+    "voices/airton-calcajeans-1126-973-v1/profile.json": "aecd2af6dc10cc0e9fa8fab10cb206a4ddd0758943273dee0dce479c05868840",
+    "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav": "d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f",
+    "references/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
+    "voices/senhor-gola-alta-amalfi-v1/profile.json": "b6670acc6ad27d13fa30f31a6f8dbd67027f420720900c54fcdfb856cabc3b6e",
+    "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav": "9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e",
+    "references/8a43f58bcc33324b398eb27d78659519d18de75ad51c68e8535ce6b6206deb23.wav": "8a43f58bcc33324b398eb27d78659519d18de75ad51c68e8535ce6b6206deb23",
+    "voices/cowboy-calcajeans-1126-223-v1/profile.json": "4bf8742d454670bd9561e8955a48cb315999828288a940ab910c0b2860d93e3a",
+    "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav": "3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70",
+    "references/a38d3e134c6b50c8b55eedc3041c03895dc909e0b032d3d62a698119a1b36181.wav": "a38d3e134c6b50c8b55eedc3041c03895dc909e0b032d3d62a698119a1b36181",
+    "voices/overshirt-airton-1126-1369-v1/profile.json": "3bd2fa0ec2d2766540f2d81f3a9eb6dc25b51503511143daf940ccfdb9bd6404",
+    "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav": "8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f",
+    "references/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6",
+    "voices/alfaiate-comfort-1126-29-v1/profile.json": "1ea1cf85a75f7f181f46c73541459efd1a4cb2f11610686c6cc79dd730545cfc",
+    "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav": "85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6",
+    "references/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
+    "voices/dr-elias-comfort-v1/profile.json": "3db1e791137b8adab7b972dee37ba76795930d085f780f382824be6e59d4d25d",
+    "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
+    "references/9eea113f8e69860b3c83a0a4bcf8a78cb4f7b8510b8d6cefd33420d96797d1fd.wav": "9eea113f8e69860b3c83a0a4bcf8a78cb4f7b8510b8d6cefd33420d96797d1fd",
+    "voices/narrador-camiseta-1126-1002-v1/profile.json": "7d2c2fbbf77fb16560e3ba99840694be6fe7ce9e78bc63faca33c9703cb2e4ca",
+    "sources/2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c.wav": "2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c",
+    "references/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav": "90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f",
+    "voices/overshirt-1126-969-v1/profile.json": "4d2b1d8eb33d79c08ac741fa59b60ecb2eb6bf36ce27bf89b4608791254f6331",
+    "sources/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav": "90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f",
+    "references/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84",
+    "voices/felipe-ladeira-overshirt-1026-2692-v1/profile.json": "c7ce061f568019a3c9bf72a7aa31a43e387ef8e5e050a1d151222ab7b00e3197",
+    "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav": "e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84",
+    "references/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
+    "voices/senhor-overshirt-1126-970-v1/profile.json": "2bb1857fe2f4c9abf49fe2e95d9ccbd4ba5a621966ee3002c82d260a9123157d",
+    "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav": "bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382",
+    "references/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138",
+    "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json": "4f3376109c8f8e41e53d11e9409231cc80a6fee50a50a6edbfc04a1d7c6612d6",
+    "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138",
+    "references/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav": "be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f",
+    "voices/marcio-calca-comfort-1026-2201-v1/profile.json": "debb0793f99765023a80b2e8c28baa5e4493991a12c950ed96d3afd3042c6207",
+    "sources/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav": "be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f",
+    "references/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav": "a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875",
+    "voices/fernando-augusto-calcacomfort-1026-2877-v1/profile.json": "6be549d485fc8531730d852fbee21d74cab6073addb1af7bbf5af9624a6eb225",
+    "sources/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav": "a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875",
+    "references/91a93f2a37803a9214f51dd377ee191977898ba1d703aca63ae4ddb7a3500c08.wav": "91a93f2a37803a9214f51dd377ee191977898ba1d703aca63ae4ddb7a3500c08",
+    "voices/cowboy-varanda-calcajeans-1126-1309-v1/profile.json": "9ec91df0fe999e4fa8c6da3561777f9bf5c9ea61d4ac70cf165ddc40792e9dfa",
+    "sources/109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f.wav": "109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f",
+    "references/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav": "09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c",
+    "voices/calcacomfort-escritorio-1126-580-v1/profile.json": "24637dfb4f4d92793024ff5d2f7508288dc8df5dccee85b3f5b9fa833c8c2c85",
+    "sources/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav": "09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c",
+    "references/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75",
+    "voices/narrador-desenho-1126-887-v1/profile.json": "ab65dc2bd34e45b5252bded60d55be7af2e823aa52b11b9a3d1856b7548c4485",
+    "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav": "23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75",
+    "references/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav": "261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132",
+    "voices/iago-segmind-cu17tr6jhdcjc-v1/profile.json": "c5d87f5c56da9575b8a3156184ec762e5b6b000ed05c680e973b089dd9c83954",
+    "sources/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav": "261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132",
+    "references/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav": "78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db",
+    "voices/felipe-ladeira-camiseta-1026-2273-v1/profile.json": "12209c22e73d2a40b554881af2299cce988ddce8892498b5c0c16d5ade6249a5",
+    "sources/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav": "78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db",
+    "references/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav": "792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81",
+    "voices/camiseta-apartamento-1026-2720-v1/profile.json": "01183cc9b74354545167323aa908187d903ffb67defc19cae3720ce280bafaa1",
+    "sources/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav": "792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81",
     "references/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786",
     "voices/altair-v1/profile.json": "a50a34e169d6a27752a3e53a3aa02facc4d09efa4b243cf487d404b17eacafeb",
-    "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786",
-    "references/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
-    "voices/dr-elias-comfort-v1/profile.json": "20b450a0a814590860639cf4306ef33352ad23c068414f4980aa5ffcfd6ead3b",
-    "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav": "bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841",
-    "references/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138",
-    "voices/cowboy-curral-calcajeans-1126-1096-v1/profile.json": "3db88e86a6cf1390caebfd7841cb770d826f5a016409d720d6bb2f736f09d8cb",
-    "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav": "7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138"
+    "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav": "e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786"
   },
   "sources": {
     "manu-v1": {
@@ -322,16 +442,136 @@
       "file": "sources/689ff457b46db3a5165e32d485b0db83db48c653d77a3b2d79e5280395453b34.wav",
       "original_filename": "original.wav"
     },
-    "altair-v1": {
-      "file": "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav",
+    "airton-flow-camiseta-urgencia-v1": {
+      "file": "sources/7261173db3919ae435e0921050c3f986bf89a8ef785c307eab2b4dd58e6eb1e2.wav",
+      "original_filename": "original.wav"
+    },
+    "tony-stark-v2": {
+      "file": "sources/20a42900fbbf6abb1a239e7df5efec3fee9e1198203bcf46631485f921efff9e.wav",
+      "original_filename": "original.wav"
+    },
+    "cujbd-pai-v1": {
+      "file": "sources/ccd66e79fa65c930a90cc172a645af5ae995f224b25e0b14e0ae39c6e932bf3e.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-ia-segmind-v1": {
+      "file": "sources/18eae82e693c75d3ebbb61c67f80e3135f8911ad61e5e0b0ddf5feaf774889ee.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-ia-ref-esteroides-v1": {
+      "file": "sources/0b6873569ac28049f7a51f4b5bac33110425f9c5d745293f192feb8c422ef735.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-ia-ref-esteroides-v2": {
+      "file": "sources/ff6d7e641f75e55421080cb48963927d6b6f808c0d16b7bd5d38c3da6c6ca871.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-ia-ref-esteroides-v3": {
+      "file": "sources/e7d26139ae83b84c62879fe9c86d3bc9c3d83e55ba2d36a36b30bf6bc508611f.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-camiseta-cu17tr6jhdb4r-v1": {
+      "file": "sources/ac046907b98fab28afd091a5572118aee79e27c58f3c0b9e8958ed6c5a86ec74.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-cgxz-omni-v2": {
+      "file": "sources/3d6e0f793a3e92b9300d231b5e5807050aa452727b2ccdd471a3345b82cb60fa.wav",
+      "original_filename": "original.wav"
+    },
+    "senhor-comfort-var8-v1": {
+      "file": "sources/dfb7f40837f6563e244841bb07468df643c5b544dd5c281668fa74c20bb60912.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-rodeio-calcajeans-v1": {
+      "file": "sources/04837f1435dd74bee1f821c17ec48a08e304a57e88d0a069fd5c0ee1522280a3.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-calcajeans-1096-v1": {
+      "file": "sources/467c6ff2ce4830e4b0acdf076192042c863f606934d80ad68b553da8f6f14441.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-calcajeans-1096-v2": {
+      "file": "sources/3b563fc41a353706e15154178b8c7baa40bf72fb6862d6adcaadadbdc94b6862.wav",
+      "original_filename": "original.wav"
+    },
+    "airton-calcajeans-1126-973-v1": {
+      "file": "sources/d2e9d58cfc9d2447cdaff72eea9873bdc098ddd36bd4b7fa8667b8e8c80e229f.wav",
+      "original_filename": "original.wav"
+    },
+    "senhor-gola-alta-amalfi-v1": {
+      "file": "sources/9efc1f3e49f38b6d53b41436f955145ee2fdbed295ac32c56f2a9e568eac7f3e.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-calcajeans-1126-223-v1": {
+      "file": "sources/3f7bc964bb80672ecac11d117881339fb47b027d31eabf609e27190e4325ca70.wav",
+      "original_filename": "original.wav"
+    },
+    "overshirt-airton-1126-1369-v1": {
+      "file": "sources/8bfebce33562a70f0e165d35888ee130d6028f7b37d890cbaba8d8975417da3f.wav",
+      "original_filename": "original.wav"
+    },
+    "alfaiate-comfort-1126-29-v1": {
+      "file": "sources/85abd56dbd5c4de04c14b3c87a9cb0defc6c40677369a6ffcb60c3cf1a123ad6.wav",
       "original_filename": "original.wav"
     },
     "dr-elias-comfort-v1": {
       "file": "sources/bed81453c6568984403ca8181186680767d80ace287f050eaf907c417f6fa841.wav",
       "original_filename": "original.wav"
     },
+    "narrador-camiseta-1126-1002-v1": {
+      "file": "sources/2fca6a8664ce497a40545becde9a8f5a5b77438cd71e99e5d4fe29bf916bf81c.wav",
+      "original_filename": "original.wav"
+    },
+    "overshirt-1126-969-v1": {
+      "file": "sources/90813dc64e7e8455408fba18014c9927f04c23000cdcda3fcc840067b114828f.wav",
+      "original_filename": "original.wav"
+    },
+    "felipe-ladeira-overshirt-1026-2692-v1": {
+      "file": "sources/e68a25ba4f9720d2b089042aa4f2cc26db2e6efb6ab98fc3bc39c3f921278f84.wav",
+      "original_filename": "original.wav"
+    },
+    "senhor-overshirt-1126-970-v1": {
+      "file": "sources/bb63db3de80d3abbbc6e8ab08640613680aea42651b0cf1f45185558e0666382.wav",
+      "original_filename": "original.wav"
+    },
     "cowboy-curral-calcajeans-1126-1096-v1": {
       "file": "sources/7218a3bf3abc12c98e3df35864a46094d8e9deedb8e608516f4021e6ba40c138.wav",
+      "original_filename": "original.wav"
+    },
+    "marcio-calca-comfort-1026-2201-v1": {
+      "file": "sources/be6a86766cb92347446afe537e7b252fb2dde5e80e6755ec4dfe6de6492d925f.wav",
+      "original_filename": "original.wav"
+    },
+    "fernando-augusto-calcacomfort-1026-2877-v1": {
+      "file": "sources/a890322be05c117320c2c1744a29043aa4e28f0853870324834e7fd9e6e14875.wav",
+      "original_filename": "original.wav"
+    },
+    "cowboy-varanda-calcajeans-1126-1309-v1": {
+      "file": "sources/109b3f50d2f13d6c00a59298102db114b096f7b529eb5effa66f66309449998f.wav",
+      "original_filename": "original.wav"
+    },
+    "calcacomfort-escritorio-1126-580-v1": {
+      "file": "sources/09ce6c15c4d66af68d73ca389d70e91023f431e0fb4e792b4ca3f7d7dcad4e2c.wav",
+      "original_filename": "original.wav"
+    },
+    "narrador-desenho-1126-887-v1": {
+      "file": "sources/23c196dd66cdc06988ded68b0b48018b29aa1ad83efc43f830380a250ce44b75.wav",
+      "original_filename": "original.wav"
+    },
+    "iago-segmind-cu17tr6jhdcjc-v1": {
+      "file": "sources/261bb1b58e7ab3b0bf960148edff7cec7707db928bd80fcda8f5311fc5f0f132.wav",
+      "original_filename": "original.wav"
+    },
+    "felipe-ladeira-camiseta-1026-2273-v1": {
+      "file": "sources/78191b876e4a3c8905ed0ce8d7fbce1c7c254320c081bc62215395a5b1dd75db.wav",
+      "original_filename": "original.wav"
+    },
+    "camiseta-apartamento-1026-2720-v1": {
+      "file": "sources/792fee30445ad0fe609e70168a6ff22e8a1a24adb766ebc3d11ae8aa10350d81.wav",
+      "original_filename": "original.wav"
+    },
+    "altair-v1": {
+      "file": "sources/e1a5790441453e5032713b745c71b3de3cc22f216bf69ff1e5191a044eb03786.wav",
       "original_filename": "original.wav"
     }
   },
