@@ -35,7 +35,9 @@
       "remote_name": "minimal-alexandre",
       "voice_id": "RUEjoo7XgYQdkgIwmvHj",
       "profile_ids": [
-        "alexandre-v1"
+        "alexandre-v1",
+        "alexandre-comfort-f71162ed-v1",
+        "alexandre-comfort-f71162ed-v2"
       ],
       "referencias_clonadas": [
         {
@@ -56,37 +58,16 @@
         "identidade_vs_referencia": 0.742
       },
       "generation_tested": true,
-      "escuta": "não realizada"
-    },
-    {
-      "voz": "alexandre-comfort",
-      "grupo": "real",
-      "remote_name": "minimal-alexandre-comfort",
-      "voice_id": "PBtOmsD6jMq7Ktu0Zvcq",
-      "profile_ids": [
-        "alexandre-comfort-f71162ed-v1",
-        "alexandre-comfort-f71162ed-v2"
-      ],
-      "referencias_clonadas": [
-        {
-          "perfil": "alexandre-comfort-f71162ed-v1",
-          "sha256": "c8c2e2620f9342681962e7873363c598ad970637aabc6610f4d65d4dc98bdd4b"
+      "escuta": "não realizada",
+      "escolha": {
+        "em": "2026-12-02",
+        "motivo": "Marconi 02/12: só a melhor versão. alexandre (RUEjoo7XgYQdkgIwmvHj) 0,742 vs referência própria contra 0,735 do comfort, faixa dinâmica 37 dB vs 26 dB; comfort vem de referência sintética Higgsfield.",
+        "descartado": {
+          "voz": "alexandre-comfort",
+          "voice_id": "PBtOmsD6jMq7Ktu0Zvcq",
+          "remote_name": "minimal-alexandre-comfort"
         }
-      ],
-      "requires_verification": false,
-      "clone_request_id": "1cc9e7378cebbc1ae4fd6cb471eac954",
-      "clonado_em": "2026-12-02T14:28:56",
-      "amostra": {
-        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/alexandre-comfort.mp3",
-        "sha256": "79c3cf8012e2cb0eea46bad59790485ef28717f4957314c515beec76f05d9113",
-        "request_id": "c53eb98ce64afe38ad801dba87110e55",
-        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
-        "transcricao": "Oi, aqui é da minimal, essa é uma amostra rápida da minha voz, falando corrido em português do Brasil",
-        "wer": 0.0,
-        "identidade_vs_referencia": 0.735
-      },
-      "generation_tested": true,
-      "escuta": "não realizada"
+      }
     },
     {
       "voz": "ester",
@@ -335,7 +316,8 @@
         "tony-garrido-v1",
         "tony-garrido-v1-restaurada",
         "tony-garrido-v2",
-        "tony-garrido-v3-limpa"
+        "tony-garrido-v3-limpa",
+        "tony-garrido-v4-limpa-lenta"
       ],
       "referencias_clonadas": [
         {
@@ -356,36 +338,16 @@
         "identidade_vs_referencia": 0.702
       },
       "generation_tested": true,
-      "escuta": "não realizada"
-    },
-    {
-      "voz": "tony-garrido-lenta",
-      "grupo": "famoso",
-      "remote_name": "minimal-tony-garrido-lenta",
-      "voice_id": "kqPDJpeJ4SiLRsWgtikC",
-      "profile_ids": [
-        "tony-garrido-v4-limpa-lenta"
-      ],
-      "referencias_clonadas": [
-        {
-          "perfil": "tony-garrido-v4-limpa-lenta",
-          "sha256": "88cc6094c90ca803e563196a547aa2a1d46b142d0410b3aeb6d8344ad9c4dbdb"
+      "escuta": "não realizada",
+      "escolha": {
+        "em": "2026-12-02",
+        "motivo": "Marconi 02/12: só a melhor versão. tony-garrido (NiigyevtN4QTa6PhJNHK, clone da v3-limpa) média 0,597 vs as 5 referências contra 0,447 da lenta; a lenta (v4, desacelerada 15% com tom) fica 0,30–0,39 contra as outras 4 referências do Garrido.",
+        "descartado": {
+          "voz": "tony-garrido-lenta",
+          "voice_id": "kqPDJpeJ4SiLRsWgtikC",
+          "remote_name": "minimal-tony-garrido-lenta"
         }
-      ],
-      "requires_verification": false,
-      "clone_request_id": "f3ab192242d2898fb1bf892647c08862",
-      "clonado_em": "2026-12-02T14:35:23",
-      "amostra": {
-        "arquivo": "C:/ULTRON/preparacao/segmind-vozes-20261202/amostras/tony-garrido-lenta.mp3",
-        "sha256": "e1641b00f19c02d0c0ed6d29cf7b7122b292aace829829d6698e0afbc05e0cbc",
-        "request_id": "723f140e5aa1a2f97aabc98ace75bfd4",
-        "texto": "Oi, aqui é da Mínimal. Essa é uma amostra rápida da minha voz, falando corrido, em português do Brasil.",
-        "transcricao": "Oi, aqui é da Minimal. Essa é uma amostra rápida da minha voz, falando corrido em português do Brasil.",
-        "wer": 0.0,
-        "identidade_vs_referencia": 0.757
-      },
-      "generation_tested": true,
-      "escuta": "não realizada"
+      }
     },
     {
       "voz": "tony-stark",
@@ -468,6 +430,21 @@
       "voz": "airton-1",
       "voice_id": "ZwQo1PwQUHvzevWT5HaX",
       "motivo": "fora da lista da ordem de Marconi 02/12 14:26; DELETE /v1/voices HTTP 200 DELETED"
+    },
+    {
+      "voz": "alexandre-comfort",
+      "voice_id": "PBtOmsD6jMq7Ktu0Zvcq",
+      "remote_name": "minimal-alexandre-comfort",
+      "motivo": "variação descartada: Marconi 02/12: só a melhor versão. alexandre (RUEjoo7XgYQdkgIwmvHj) 0,742 vs referência própria contra 0,735 do comfort, faixa dinâmica 37 dB vs 26 dB; comfort vem de referência sintética Higgsfield.",
+      "em": "2026-12-02"
+    },
+    {
+      "voz": "tony-garrido-lenta",
+      "voice_id": "kqPDJpeJ4SiLRsWgtikC",
+      "remote_name": "minimal-tony-garrido-lenta",
+      "motivo": "variação descartada: Marconi 02/12: só a melhor versão. tony-garrido (NiigyevtN4QTa6PhJNHK, clone da v3-limpa) média 0,597 vs as 5 referências contra 0,447 da lenta; a lenta (v4, desacelerada 15% com tom) fica 0,30–0,39 contra as outras 4 referências do Garrido.",
+      "em": "2026-12-02"
     }
-  ]
+  ],
+  "ordem_melhor_versao": "Marconi 02/12/2026: na Segmind manter APENAS a melhor versão de cada voz (12 vozes, uma por nome); todos os perfis da voz apontam para o clone escolhido."
 }
