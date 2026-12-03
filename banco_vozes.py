@@ -353,6 +353,14 @@ def publish(ident):
         return {'published_commit': git('rev-parse', 'HEAD'), 'voice': ident}
 
 
+VOICE_CONVERT_LOCAL_REFUSED = (
+    'BLOQUEADO: Seed-VC e conversao de voz local estao PROIBIDOS '
+    '(ordem permanente de Marconi 03/12/2026: "o voice convert ficou com sotaque americano. '
+    'isso nao e a primeira vez. DEVE SER FEITO NO SEGMIND"). '
+    'Use SEMPRE a Segmind: segmind-voz converter --voz <perfil> --fonte <audio> --saida <arq.wav>'
+)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
@@ -378,6 +386,9 @@ def main():
     elif args.command == 'sync':
         result = sync()
     else:
+        if args.args and str(args.args[0]).strip().lower() == 'convert':
+            print(json.dumps({'error': VOICE_CONVERT_LOCAL_REFUSED, 'use': 'segmind-voz converter --voz <perfil> --fonte <audio> --saida <arq.wav>'}, ensure_ascii=False), file=sys.stderr)
+            return 2
         try:
             sync()
         except Exception as exc:
