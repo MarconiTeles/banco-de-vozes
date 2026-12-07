@@ -20,4 +20,10 @@ if len(sys.argv) > 1 and sys.argv[1].strip().lower() == 'convert':
     sys.exit(2)
 
 script = Path(__file__).resolve().parent / 'banco_vozes.py'
-os.execv(sys.executable, [sys.executable, str(script), 'run', *sys.argv[1:]])
+argv = [sys.executable, str(script), 'run', *sys.argv[1:]]
+if os.name == 'nt':
+    # No Windows o os.execv cria outro processo e este sai com 0 na hora: o código de saída (2 da recusa, 4 da voz
+    # fora da tabela, 3 da falha) se perdia (kit narrar-segmind-20261207 no U01, 07/12/2026). Aqui o código é repassado.
+    import subprocess
+    sys.exit(subprocess.call(argv))
+os.execv(sys.executable, argv)
