@@ -1,7 +1,23 @@
 #!/usr/bin/python3
+import json
 import os
 from pathlib import Path
 import sys
+
+# ORDEM PERMANENTE de Marconi, 03/12/2026 13:00: "o voice convert ficou com sotaque americano.
+# isso nao e a primeira vez. DEVE SER FEITO NO SEGMIND". Conversão local (Seed-VC) PROIBIDA,
+# inclusive como fallback: recusada aqui, antes de sincronizar ou abrir qualquer motor.
+VOICE_CONVERT_LOCAL_REFUSED = (
+    'BLOQUEADO: Seed-VC e conversao de voz local estao PROIBIDOS '
+    '(ordem permanente de Marconi 03/12/2026: "o voice convert ficou com sotaque americano. '
+    'isso nao e a primeira vez. DEVE SER FEITO NO SEGMIND"). '
+    'Use SEMPRE a Segmind: segmind-voz converter --voz <perfil> --fonte <audio> --saida <arq.wav>'
+)
+if len(sys.argv) > 1 and sys.argv[1].strip().lower() == 'convert':
+    print(json.dumps({'error': VOICE_CONVERT_LOCAL_REFUSED,
+                      'use': 'segmind-voz converter --voz <perfil> --fonte <audio> --saida <arq.wav>'},
+                     ensure_ascii=False), file=sys.stderr)
+    sys.exit(2)
 
 script = Path(__file__).resolve().parent / 'banco_vozes.py'
 os.execv(sys.executable, [sys.executable, str(script), 'run', *sys.argv[1:]])
