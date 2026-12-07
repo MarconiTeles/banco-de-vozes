@@ -361,28 +361,19 @@ VOICE_CONVERT_LOCAL_REFUSED = (
 )
 
 
-# Locução pela Segmind, padrão (ordem de Marconi, 02/12/2026 14:20: "quero todas as nossas vozes prontas pra usar no segmind.
-# sera o novo padrao de locucao"): `drama-voice narrar` / `banco_vozes.py run narrar` encaminham para
+# Locução pela Segmind, padrão nas 5 máquinas (ordem de Marconi, 02/12/2026 14:20: "quero todas as nossas vozes prontas pra
+# usar no segmind. sera o novo padrao de locucao"): `drama-voice narrar` / `banco_vozes.py run narrar` encaminham para
 # `segmind-voz narrar --motor segmind`. Só valem as 12 vozes de integrations/segmind.json (ElevenLabs v4 dentro da Segmind);
-# voz fora da tabela é erro claro (código 4), sem clonar e sem Drama. Drama 3 local como RESERVA (ordem de Marconi,
-# 07/12/2026 06:20: "Nao, o Drama fica como reserva se a Segmind falhar"): quando a Segmind falha, o próprio segmind-voz
-# chama `drama-voice narrar` com SEGMIND_VOZ_RESERVA=1 e o motivo em DRAMA_RESERVA_MOTIVO; só então o lançador passa o
-# narrar ao runtime do Drama. Reserva sem motivo e `--motor drama` (Drama como primeira opção) recusam com código 2.
+# voz fora da tabela é erro claro (código 4), sem clonar e sem Drama. Se a Segmind falhar, a reserva é o Higgsfield, com o
+# motivo registrado pelo segmind-voz (Marconi, 07/12/2026 06:33: "O fallback no Mac tmb e Higgs porem n precisa deletar drama
+# la"). O Drama 3 não é reserva em lugar nenhum: chamado como reserva (SEGMIND_VOZ_RESERVA=1) o narrar recusa com código 2.
 TABELA_SEGMIND = ROOT / 'integrations' / 'segmind.json'
 NARRAR_DRAMA_RECUSADO = (
-    'BLOQUEADO: o Drama 3 local nao e primeira opcao da locucao (ordem de Marconi, 07/12/2026 06:20: '
-    '"o Drama fica como reserva se a Segmind falhar"). A narracao sai pela Segmind: '
-    'segmind-voz narrar --roteiro NARRACAO.json [--saida PASTA]; o Drama so entra como reserva, chamado pelo '
-    'proprio segmind-voz quando a Segmind falha (erro, fora do ar, sem credito), com o motivo registrado.'
+    'BLOQUEADO: o Drama 3 nao e fallback nem reserva da locucao (ordem de Marconi, 07/12/2026 06:33: padrao Segmind nas 5 '
+    'maquinas; se a Segmind falhar, a reserva e o Higgsfield). A narracao sai pela Segmind: '
+    'segmind-voz narrar --roteiro NARRACAO.json [--saida PASTA]; falha da Segmind: o segmind-voz registra o motivo e '
+    'indica a reserva no Higgsfield.'
 )
-
-
-def motivo_reserva():
-    """Motivo da reserva do Drama (SEGMIND_VOZ_RESERVA=1 e DRAMA_RESERVA_MOTIVO), ou None."""
-    if os.environ.get('SEGMIND_VOZ_RESERVA') != '1':
-        return None
-    m = ' '.join(str(os.environ.get('DRAMA_RESERVA_MOTIVO') or '').split())
-    return m or None
 
 
 def vozes_segmind():
@@ -412,7 +403,7 @@ def segmind_voz_cmd():
     if pronto:
         return [pronto]
     raise RuntimeError('segmind-voz nao encontrado nesta maquina (~/.t3/tools/orq/segmind-voz.mjs com node, ou segmind-voz no PATH); '
-                       'nada foi gerado (o Drama so entra como reserva chamado pelo segmind-voz). Avise o Joao Claude (Infra).')
+                       'nada foi gerado e o Drama nao entra no lugar (reserva da Segmind: Higgsfield). Avise o Joao Claude (Infra).')
 
 
 def roteiro_de(args):
@@ -442,7 +433,7 @@ def narrar_segmind(args):
         print(json.dumps({'error': msg, **extra}, ensure_ascii=False), file=sys.stderr)
         return cod
     if os.environ.get('SEGMIND_VOZ_RESERVA') == '1':
-        return erro(NARRAR_DRAMA_RECUSADO, 2)  # a reserva nunca volta à Segmind (evita laço); sem motivo, recusa
+        return erro(NARRAR_DRAMA_RECUSADO, 2)
     if any(a == '--motor' and i + 1 < len(args) and args[i + 1].lower() == 'drama' or a.lower() == '--motor=drama' for i, a in enumerate(args)):
         return erro(NARRAR_DRAMA_RECUSADO, 2)
     roteiro = roteiro_de(args)
@@ -456,17 +447,17 @@ def narrar_segmind(args):
         achada = voz_segmind(voz)
         validas = sorted({str(v.get('voz')) for v in vozes_segmind()})
     except Exception as exc:
-        return erro(f'tabela da Segmind ilegivel ({TABELA_SEGMIND}): {exc}; nada foi gerado', 3)
+        return erro(f'tabela da Segmind ilegivel ({TABELA_SEGMIND}): {exc}; nada foi gerado e o Drama nao entra no lugar (reserva da Segmind: Higgsfield)', 3)
     if not achada:
         return erro(f'voz "{voz}" fora das vozes da Segmind (integrations/segmind.json). So valem as {len(validas)} vozes da Segmind: '
-                    + ', '.join(validas) + '. Nada foi gerado: sem clonagem e sem Drama (voz fora da tabela nao e falha da Segmind). '
+                    + ', '.join(validas) + '. Nada foi gerado: sem clonagem e sem Drama (o Drama nao e reserva; Marconi, 07/12/2026 06:33). '
                     'Use uma dessas vozes no campo "voz" do roteiro.', 4, vozes_validas=validas)
     try:
         cmd = segmind_voz_cmd()
     except RuntimeError as exc:
         return erro(str(exc), 3)
     print(json.dumps({'narrar': 'segmind', 'voz': voz, 'voz_segmind': achada.get('voz'), 'voice_id': achada.get('voice_id'),
-                      'motivo': 'locucao pela Segmind, padrao (Marconi, 02/12/2026); Drama 3 local so como reserva se a Segmind falhar (Marconi, 07/12/2026 06:20)'}, ensure_ascii=False), file=sys.stderr)
+                      'motivo': 'locucao pela Segmind, padrao (Marconi, 02/12/2026); reserva no Higgsfield se a Segmind falhar; Drama nao e reserva (Marconi, 07/12/2026 06:33)'}, ensure_ascii=False), file=sys.stderr)
     return executar_runtime([*cmd, 'narrar', *sem_motor(args), '--motor', 'segmind'])
 
 
@@ -499,9 +490,8 @@ def main():
             print(json.dumps({'error': VOICE_CONVERT_LOCAL_REFUSED, 'use': 'segmind-voz converter --voz <perfil> --fonte <audio> --saida <arq.wav>'}, ensure_ascii=False), file=sys.stderr)
             return 2
         narrar = bool(args.args) and str(args.args[0]).strip().lower() == 'narrar'
-        reserva = motivo_reserva() if narrar else None
-        if narrar and os.environ.get('SEGMIND_VOZ_RESERVA') == '1' and not reserva:
-            return narrar_segmind(args.args[1:])  # reserva sem motivo: recusa antes de sincronizar
+        if narrar and os.environ.get('SEGMIND_VOZ_RESERVA') == '1':
+            return narrar_segmind(args.args[1:])  # recusa antes de sincronizar: Drama não é reserva (a reserva da Segmind é o Higgsfield)
         try:
             sync()
         except Exception as exc:
@@ -509,11 +499,8 @@ def main():
             # erro já enganou uma thread no notebook (01/11/2026).
             print(json.dumps({'error': 'Banco de vozes não sincronizou; nada foi executado: ' + str(exc)}, ensure_ascii=False), file=sys.stderr)
             return 2
-        if narrar and not reserva:
+        if narrar:
             return narrar_segmind(args.args[1:])
-        if narrar:  # reserva da Segmind com motivo (Marconi, 07/12/2026 06:20): o narrar vai ao runtime do Drama 3 local
-            print(json.dumps({'narrar': 'drama-reserva', 'motivo': reserva, 'ordem': 'Marconi, 07/12/2026 06:20: "Nao, o Drama fica como reserva se a Segmind falhar"'},
-                             ensure_ascii=False), file=sys.stderr)
         config, _ = machine()
         code = executar_runtime([config['python'], config['runtime'], *args.args])
         if code == 0 and args.args and args.args[0] == 'voice-add':
