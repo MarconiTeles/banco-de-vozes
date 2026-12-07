@@ -361,6 +361,103 @@ VOICE_CONVERT_LOCAL_REFUSED = (
 )
 
 
+# Locução só pela Segmind (ordem de Marconi, 02/12/2026 14:20: "quero todas as nossas vozes prontas pra usar no segmind.
+# sera o novo padrao de locucao"; aplicada em 07/12/2026): `drama-voice narrar` / `banco_vozes.py run narrar` encaminham
+# para `segmind-voz narrar --motor segmind`. Só valem as 12 vozes de integrations/segmind.json (ElevenLabs v4 dentro da
+# Segmind); voz fora da tabela é erro claro (código 4), sem clonar e sem cair no Drama. O Drama 3 deixou de ser fallback:
+# chamado como reserva (SEGMIND_VOZ_RESERVA=1) o narrar recusa com código 2, o que também evita laço.
+TABELA_SEGMIND = ROOT / 'integrations' / 'segmind.json'
+NARRAR_DRAMA_RECUSADO = (
+    'BLOQUEADO: o Drama 3 nao e mais fallback da locucao (ordem de Marconi, 02/12/2026: a Segmind e o padrao de locucao). '
+    'A narracao sai so pela Segmind: segmind-voz narrar --roteiro NARRACAO.json [--saida PASTA]'
+)
+
+
+def vozes_segmind():
+    return read(TABELA_SEGMIND).get('voices') or []
+
+
+def voz_segmind(nome):
+    n = str(nome or '').strip().lower()
+    if not n:
+        return None
+    for v in vozes_segmind():
+        if n in (str(v.get('voz', '')).lower(), str(v.get('remote_name', '')).lower()) or n in [str(x).lower() for x in v.get('profile_ids') or []]:
+            return v
+    return None
+
+
+def segmind_voz_cmd():
+    """Comando do segmind-voz (orq): ULTRON_SEGMIND_VOZ (caminho do .mjs), ~/.t3/tools/orq/segmind-voz.mjs ou o
+    segmind-voz do PATH. Nunca o Drama."""
+    cands = [Path(os.environ['ULTRON_SEGMIND_VOZ'])] if os.environ.get('ULTRON_SEGMIND_VOZ') else []
+    cands.append(Path.home() / '.t3' / 'tools' / 'orq' / 'segmind-voz.mjs')
+    node = shutil.which('node')
+    for c in cands:
+        if c.is_file() and node:
+            return [node, str(c)]
+    pronto = shutil.which('segmind-voz')
+    if pronto:
+        return [pronto]
+    raise RuntimeError('segmind-voz nao encontrado nesta maquina (~/.t3/tools/orq/segmind-voz.mjs com node, ou segmind-voz no PATH); '
+                       'nada foi gerado e o Drama nao entra no lugar. Avise o Joao Claude (Infra).')
+
+
+def roteiro_de(args):
+    for i, a in enumerate(args):
+        if a == '--roteiro' and i + 1 < len(args):
+            return args[i + 1]
+        if a.startswith('--roteiro='):
+            return a.split('=', 1)[1]
+    return None
+
+
+def sem_motor(args):
+    out, i = [], 0
+    while i < len(args):
+        if args[i] == '--motor':
+            i += 2
+            continue
+        if not args[i].startswith('--motor='):
+            out.append(args[i])
+        i += 1
+    return out
+
+
+def narrar_segmind(args):
+    """`run narrar ...` -> `segmind-voz narrar ... --motor segmind`. Devolve o código de saída."""
+    def erro(msg, cod, **extra):
+        print(json.dumps({'error': msg, **extra}, ensure_ascii=False), file=sys.stderr)
+        return cod
+    if os.environ.get('SEGMIND_VOZ_RESERVA') == '1':
+        return erro(NARRAR_DRAMA_RECUSADO, 2)
+    if any(a == '--motor' and i + 1 < len(args) and args[i + 1].lower() == 'drama' or a.lower() == '--motor=drama' for i, a in enumerate(args)):
+        return erro(NARRAR_DRAMA_RECUSADO, 2)
+    roteiro = roteiro_de(args)
+    if not roteiro:
+        return erro('use: drama-voice narrar --roteiro NARRACAO.json [--saida PASTA] (locucao pela Segmind)', 2)
+    try:
+        voz = read(roteiro).get('voz')
+    except Exception as exc:
+        return erro(f'roteiro ilegivel ({roteiro}): {exc}', 2)
+    try:
+        achada = voz_segmind(voz)
+        validas = sorted({str(v.get('voz')) for v in vozes_segmind()})
+    except Exception as exc:
+        return erro(f'tabela da Segmind ilegivel ({TABELA_SEGMIND}): {exc}; nada foi gerado e o Drama nao entra no lugar', 3)
+    if not achada:
+        return erro(f'voz "{voz}" fora das vozes da Segmind (integrations/segmind.json). So valem as {len(validas)} vozes da Segmind: '
+                    + ', '.join(validas) + '. Nada foi gerado: sem clonagem e sem Drama (o Drama nao e mais fallback; Marconi, 02/12/2026). '
+                    'Use uma dessas vozes no campo "voz" do roteiro.', 4, vozes_validas=validas)
+    try:
+        cmd = segmind_voz_cmd()
+    except RuntimeError as exc:
+        return erro(str(exc), 3)
+    print(json.dumps({'narrar': 'segmind', 'voz': voz, 'voz_segmind': achada.get('voz'), 'voice_id': achada.get('voice_id'),
+                      'motivo': 'locucao so pela Segmind (Marconi, 02/12/2026); Drama nao e fallback'}, ensure_ascii=False), file=sys.stderr)
+    return executar_runtime([*cmd, 'narrar', *sem_motor(args), '--motor', 'segmind'])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
@@ -389,6 +486,9 @@ def main():
         if args.args and str(args.args[0]).strip().lower() == 'convert':
             print(json.dumps({'error': VOICE_CONVERT_LOCAL_REFUSED, 'use': 'segmind-voz converter --voz <perfil> --fonte <audio> --saida <arq.wav>'}, ensure_ascii=False), file=sys.stderr)
             return 2
+        narrar = bool(args.args) and str(args.args[0]).strip().lower() == 'narrar'
+        if narrar and os.environ.get('SEGMIND_VOZ_RESERVA') == '1':
+            return narrar_segmind(args.args[1:])  # recusa antes de sincronizar: Drama não é fallback
         try:
             sync()
         except Exception as exc:
@@ -396,6 +496,8 @@ def main():
             # erro já enganou uma thread no notebook (01/11/2026).
             print(json.dumps({'error': 'Banco de vozes não sincronizou; nada foi executado: ' + str(exc)}, ensure_ascii=False), file=sys.stderr)
             return 2
+        if narrar:
+            return narrar_segmind(args.args[1:])
         config, _ = machine()
         code = executar_runtime([config['python'], config['runtime'], *args.args])
         if code == 0 and args.args and args.args[0] == 'voice-add':
