@@ -1,6 +1,7 @@
-"""`drama-voice narrar` / `banco_vozes.py run narrar` vão SÓ para a Segmind (Marconi, 02/12/2026; aplicado em 07/12/2026).
-Só valem as 12 vozes de integrations/segmind.json; voz fora dá erro claro (código 4) sem clonar e sem Drama; o Drama não é
-fallback (reserva recusada com código 2)."""
+"""`drama-voice narrar` / `banco_vozes.py run narrar` vão à Segmind, padrão (Marconi, 02/12/2026). Só valem as 12 vozes de
+integrations/segmind.json; voz fora dá erro claro (código 4) sem clonar e sem Drama. Drama 3 local como RESERVA (Marconi,
+07/12/2026 06:20: "Nao, o Drama fica como reserva se a Segmind falhar"): com SEGMIND_VOZ_RESERVA=1 e o motivo em
+DRAMA_RESERVA_MOTIVO o lançador passa o narrar ao runtime do Drama; reserva sem motivo e --motor drama recusam (código 2)."""
 import json
 import os
 from pathlib import Path
@@ -24,6 +25,7 @@ class NarrarSoSegmind(unittest.TestCase):
         p = patch.object(b, 'segmind_voz_cmd', lambda: ['node', '/orq/segmind-voz.mjs']); p.start(); self.addCleanup(p.stop)
         p = patch.dict(os.environ, {}, clear=False); p.start(); self.addCleanup(p.stop)
         os.environ.pop('SEGMIND_VOZ_RESERVA', None)
+        os.environ.pop('DRAMA_RESERVA_MOTIVO', None)
 
     def roteiro(self, voz):
         f = Path(self.d.name) / f'{voz}.json'
@@ -59,7 +61,16 @@ class NarrarSoSegmind(unittest.TestCase):
             self.assertEqual(b.narrar_segmind(['--roteiro', rot]), 4)
         self.assertEqual(self.chamadas, [])
 
-    def test_drama_como_reserva_ou_motor_drama_recusa_2(self):
+    def test_motivo_reserva(self):
+        self.assertIsNone(b.motivo_reserva())
+        os.environ['SEGMIND_VOZ_RESERVA'] = '1'
+        self.assertIsNone(b.motivo_reserva())
+        os.environ['DRAMA_RESERVA_MOTIVO'] = '  sem crédito:  saldo 0 '
+        self.assertEqual(b.motivo_reserva(), 'sem crédito: saldo 0')
+        os.environ['SEGMIND_VOZ_RESERVA'] = '0'
+        self.assertIsNone(b.motivo_reserva())
+
+    def test_drama_como_primeira_opcao_ou_reserva_sem_volta_a_segmind_recusa_2(self):
         rot = self.roteiro('fernando-v1')
         self.assertEqual(b.narrar_segmind(['--roteiro', rot, '--motor', 'drama']), 2)
         self.assertEqual(b.narrar_segmind(['--roteiro', rot, '--motor=drama']), 2)
@@ -83,16 +94,30 @@ class SegmindVozCmd(unittest.TestCase):
                 patch.object(b.Path, 'home', lambda: Path('/nao/existe')):
             with self.assertRaises(RuntimeError) as cm:
                 b.segmind_voz_cmd()
-            self.assertIn('Drama nao entra', str(cm.exception))
+            self.assertIn('Drama so entra como reserva', str(cm.exception))
 
 
-class LancadorRecusaReserva(unittest.TestCase):
-    def test_lancador_drama_voice_recusa_reserva_com_2(self):
+class LancadorReserva(unittest.TestCase):
+    def test_lancador_drama_voice_recusa_reserva_sem_motivo_com_2(self):
         aqui = Path(b.__file__).resolve().parent
+        env = {**os.environ, 'SEGMIND_VOZ_RESERVA': '1'}; env.pop('DRAMA_RESERVA_MOTIVO', None)
         r = subprocess.run([sys.executable, str(aqui / 'drama-voice'), 'narrar', '--roteiro', 'x.json'], capture_output=True, text=True,
-                           timeout=60, env={**os.environ, 'SEGMIND_VOZ_RESERVA': '1'})
+                           timeout=60, env=env, encoding='utf-8')
         self.assertEqual(r.returncode, 2, r.stderr[-400:])
-        self.assertIn('nao e mais fallback', json.loads(r.stderr.strip().splitlines()[-1])['error'])
+        self.assertIn('nao e primeira opcao', json.loads(r.stderr.strip().splitlines()[-1])['error'])
+
+    def test_main_reserva_com_motivo_vai_ao_runtime_do_drama(self):
+        chamadas = []
+        with patch.dict(os.environ, {'SEGMIND_VOZ_RESERVA': '1', 'DRAMA_RESERVA_MOTIVO': 'fora do ar: HTTP 503'}),                 patch.object(b, 'sync', lambda: None), patch.object(b, 'machine', lambda: ({'python': 'py', 'runtime': 'drama_voice_windows.py'}, None)),                 patch.object(b, 'executar_runtime', lambda cmd: chamadas.append(cmd) or 0),                 patch.object(b, 'narrar_segmind', lambda a: self.fail('reserva não pode voltar à Segmind')),                 patch.object(sys, 'argv', ['banco_vozes.py', 'run', 'narrar', '--roteiro', 'r.json', '--saida', 'out']):
+            self.assertEqual(b.main(), 0)
+        self.assertEqual(chamadas, [['py', 'drama_voice_windows.py', 'narrar', '--roteiro', 'r.json', '--saida', 'out']])
+
+    def test_main_sem_reserva_vai_a_segmind(self):
+        chamado = []
+        env = {k: v for k, v in os.environ.items() if k not in ('SEGMIND_VOZ_RESERVA', 'DRAMA_RESERVA_MOTIVO')}
+        with patch.dict(os.environ, env, clear=True), patch.object(b, 'sync', lambda: None),                 patch.object(b, 'executar_runtime', lambda cmd: self.fail('Drama como primeira opção')),                 patch.object(b, 'narrar_segmind', lambda a: chamado.append(a) or 0),                 patch.object(sys, 'argv', ['banco_vozes.py', 'run', 'narrar', '--roteiro', 'r.json']):
+            self.assertEqual(b.main(), 0)
+        self.assertEqual(chamado, [['--roteiro', 'r.json']])
 
 
 if __name__ == '__main__':
